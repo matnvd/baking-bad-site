@@ -26,20 +26,22 @@ const { past } = await getEvents();
       past.map((e, i) => {
         const cover = photosFor(e.id)[0];
         return (
-          <li>
+          <li class:list={{ lead: i === 0 }}>
             <a href={`/gallery/${e.id}/`}>
               {cover ? (
-                <Photo photo={cover} alt="" class="shot" eager={i < 10} sizes="(min-width: 1000px) 212px, (min-width: 800px) 25vw, (min-width: 560px) 33vw, 50vw" />
+                <Photo photo={cover} alt="" class="shot" eager={i < 10} sizes={i === 0 ? '(min-width: 1000px) 434px, (min-width: 800px) 50vw, (min-width: 560px) 67vw, 100vw' : '(min-width: 1000px) 212px, (min-width: 800px) 25vw, (min-width: 560px) 33vw, 50vw'} />
               ) : (
                 <span class="shot empty">
                   <Image src={paws} alt="" width={120} />
                 </span>
               )}
-              {e.kind === 'collab' && <span class="tag">Collab</span>}
               <span class="cap">
                 <span class="name">{e.displayTitle}</span>
                 {e.bake && <span class="bake">{e.bake}</span>}
-                <time datetime={e.date}>{monthYear(e)}</time>
+                <span class="meta">
+                  <time datetime={e.date}>{monthYear(e)}</time>
+                  {e.kind === 'collab' && <> · Collab</>}
+                </span>
               </span>
             </a>
           </li>
@@ -84,18 +86,9 @@ const { past } = await getEvents();
   a:hover :global(.shot img) { transform: scale(1.06); }
   .empty { display: grid; place-items: end center; background: var(--apricot); }
 
-  .tag {
-    position: absolute;
-    top: 8px;
-    left: 8px;
-    padding: 0.2em 0.8em;
-    border-radius: 999px;
-    background: var(--apricot);
-    color: var(--ink);
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.74rem;
-  }
+  /* the most recent night */
+  .lead { grid-column: span 2; grid-row: span 2; }
+
   /* dark enough behind the text for AA contrast on any photo */
   .cap {
     position: absolute;
@@ -109,7 +102,10 @@ const { past } = await getEvents();
   }
   .name { font-family: var(--font-display); font-weight: 700; font-size: 1rem; line-height: 1.2; text-wrap: balance; }
   .bake { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-  time { font-weight: 700; color: var(--blush); }
+  .meta { font-weight: 700; color: var(--blush); }
+  .lead .cap { padding: 48px 18px 16px; font-size: 0.95rem; }
+  .lead .name { font-size: 1.6rem; }
+  .lead .bake { white-space: normal; }
 
   @media (max-width: 999px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
   @media (max-width: 799px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

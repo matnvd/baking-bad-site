@@ -18,7 +18,7 @@ const path = Astro.url.pathname.replace(/\/?$/, '/');
           nav.map((item) => (
             <li>
               <a href={item.href} aria-current={path === item.href ? 'page' : item.href !== '/' && path.startsWith(item.href) ? 'true' : undefined}>
-                {item.label}
+                <span style={`view-transition-name:nav-${item.label.toLowerCase()}`}>{item.label}</span>
               </a>
             </li>
           ))
@@ -64,12 +64,14 @@ const path = Astro.url.pathname.replace(/\/?$/, '/');
   }
   ul {
     display: flex;
-    gap: 2px;
+    gap: 14px;
     margin: 0;
     padding: 0;
     list-style: none;
   }
   nav a {
+    position: relative;
+    isolation: isolate;
     display: block;
     padding: 8px 14px;
     border-radius: 999px;
@@ -79,18 +81,28 @@ const path = Astro.url.pathname.replace(/\/?$/, '/');
     text-decoration: none;
     transition: background-color 0.2s;
   }
-  nav a:hover { background: var(--blush); }
-  nav a[aria-current] {
+  nav a span { display: inline-block; }
+  nav a:not([aria-current]):hover { background: var(--blush); }
+  nav a[aria-current] { color: var(--cream); }
+  /* The dark pill. Its name lets the browser slide it to the next page's tab
+     (see "Page transitions" in global.css). */
+  nav a[aria-current]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 999px;
     background: var(--ink);
-    color: var(--cream);
+    view-transition-name: nav-pill;
   }
   @media (max-width: 520px) {
     .brand-name { display: none; }
+    ul { gap: 8px; }
     nav a { padding: 8px 12px; }
   }
   @media (max-width: 400px) {
     .bar { gap: 6px; }
-    ul { gap: 0; }
+    ul { gap: clamp(0px, (100vw - 310px) / 10, 8px); }
     nav a { padding: 8px; font-size: 0.95rem; }
   }
 </style>
