@@ -5,6 +5,7 @@ import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ExternalLink from '../../components/ExternalLink.astro';
 import Photo from '../../components/Photo.astro';
+import PhotoPages from '../../components/PhotoPages.astro';
 import PhotoViewer from '../../components/PhotoViewer.astro';
 import Recipe from '../../components/Recipe.astro';
 import { getEvents, type EventView } from '../../lib/events';
@@ -27,10 +28,6 @@ const { event: e, newer, older } = Astro.props;
 const photos = photosFor(e.id);
 const clips = videos.filter((v) => v.event === e.id);
 const recipes = (await getEntry('recipes', e.id))?.data.recipes ?? [];
-// Square tiles that fill exactly two rows on wide screens: `cols` columns,
-// with the first `big` photos taking 2×2. Other counts use a plain grid.
-const total = photos.length + clips.length;
-const [cols, big] = { 5: [4, 1], 6: [6, 2], 7: [5, 1], 8: [4, 0], 9: [6, 1] }[total] ?? [5, 0];
 const org = e.kind === 'collab' ? e.partner : undefined;
 ---
 
@@ -53,16 +50,7 @@ const org = e.kind === 'collab' ? e.partner : undefined;
 
     {
       photos.length + clips.length > 0 ? (
-        <section class="photos" aria-label="Photos" style={`--cols:${cols}`}>
-          {photos.map((p, i) => (
-            <button type="button" class:list={{ big: i < big }} data-gallery={e.id} data-index={i} aria-label={`Enlarge photo ${i + 1} of ${photos.length}`}>
-              <Photo photo={p} alt="" eager={i < 8} sizes={i < big ? '(min-width: 760px) 440px, 67vw' : '(min-width: 760px) 270px, 33vw'} />
-            </button>
-          ))}
-          {clips.map((v) => (
-            <video controls muted loop playsinline preload="none" poster={v.poster} src={v.src} width={v.w} height={v.h} aria-label={`Video: ${v.label}`} />
-          ))}
-        </section>
+        <PhotoPages id={e.id} photos={photos} clips={clips} />
       ) : (
         <p class="muted">Photos from this night are coming soon.</p>
       )
@@ -104,30 +92,6 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   .lede { margin-bottom: 14px; }
   .lede > * { display: block; }
 
-  .photos {
-    display: grid;
-    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
-    gap: 10px;
-  }
-  .photos > * {
-    position: relative;
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1;
-    padding: 0;
-    border: 0;
-    border-radius: var(--radius-sm);
-    background: none;
-    overflow: hidden;
-  }
-  .big { grid-column: span 2; grid-row: span 2; }
-  .photos button { cursor: zoom-in; }
-  .photos button :global(.photo) { position: absolute; inset: 0; }
-  .photos button :global(img) { transition: transform 0.5s var(--ease-out); }
-  .photos button:hover :global(img) { transform: scale(1.04); }
-  .photos video { object-fit: cover; background: var(--blush); }
-
   .recipes { display: grid; gap: 16px; margin-top: 40px; }
 
   .more { display: flex; justify-content: space-between; gap: 12px; margin-top: 40px; }
@@ -154,8 +118,6 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   }
 
   @media (max-width: 760px) {
-    .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    .big ~ .big { grid-column: auto; grid-row: auto; }
     .step { gap: 10px; font-size: 0.92rem; }
     .step :global(.thumb) { width: 52px; height: 52px; }
   }

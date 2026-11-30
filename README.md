@@ -26,7 +26,7 @@ Event photos aren't in git. To see them locally you need the club's original pho
 ```
 src/
   pages/               index.astro (home), gallery/ (grid + one page per night), team.astro, join.astro, 404.astro
-  components/          Intro, Countdown, VideoReel, Carousel, EventPhotoCard, PhotoViewer, Recipe, Photo, Mascot, ExternalLink, Header, Footer
+  components/          Intro, Countdown, VideoReel, Carousel, EventPhotoCard, PhotoPages, PhotoViewer, Recipe, Photo, Mascot, ExternalLink, Header, Footer
   content/events/      one .yaml file per event   ← officers edit these
   content/recipes/     one .yaml file per night   ← officers edit these
   data/officers.ts     officer rosters            ← officers edit this
@@ -67,7 +67,7 @@ Always quote `time` values. Commit and push; Cloudflare rebuilds in about a minu
 
 1. Put the event's originals in `media/bake_nights/<folder>/` (same folders as the shared Drive).
 2. Pick photos: `node scripts/contact-sheets.mjs` makes numbered contact sheets in `/tmp/bakingbad-sheets/` (with an `index.txt` mapping numbers to filenames).
-3. Add the event to `scripts/photo-picks.json`: the folder name and the chosen filenames, **first one = cover**. To add a frame to the intro animation, add it to `loader` too.
+3. Add the event to `scripts/photo-picks.json`: the folder name and your 6–8 favorite filenames, **first one = cover**. **Every other photo in the folder is published too**, after your favorites, 8 per page on that night's Gallery page. To leave any out, add `"skip": ["IMG_1234.HEIC"]` to the event. To add a frame to the intro animation, add it to `loader` too.
    For a video loop on the home page, add an entry like `{ "event": "2026-04-30-french-francophone-society", "file": "IMG_3920.MOV", "start": 1, "duration": 6, "label": "Piping tartelettes" }` to `videos` (start/duration in seconds; keep it 5–7 s; it's cropped to vertical 9:16 and muted). The event must also be listed under `events`.
 4. `npm run photos:build` converts them to web sizes (AVIF + WebP at 480/960/1600 px; videos as 540×960 MP4 + poster) in `public/media/` and updates `src/data/photos.json`. Needs ffmpeg for videos (`brew install ffmpeg`).
 5. `npm run photos:upload` pushes the new files to R2 (needs `.env`, see below).
@@ -133,7 +133,7 @@ Cloudflare renames dashboard items now and then. If a label below doesn't match,
 
 Every push to `main` builds and redeploys automatically. Other branches get their own preview URLs.
 
-**Storage math:** each published photo is about 0.6 MB across all its sizes and each video loop about 0.5 MB, so roughly 100 MB per year at 6–8 photos per event. R2's free tier is 10 GB with free bandwidth; beyond that it's $0.015/GB-month.
+**Storage math:** each published photo is about 0.6 MB across all its sizes and each video loop about 0.5 MB, so a year of about 16 nights with every photo published is roughly 500 MB. R2's free tier is 10 GB with free bandwidth; beyond that it's $0.015/GB-month.
 
 To test the production setup locally: `npm run build && npx wrangler pages dev` (serves dist/ plus the `/media` function at http://localhost:8788 with a local, empty R2; seed it with `npx wrangler r2 object put bakingbad-media/<key> --file <file> --local`, and delete `dist/media` first so photos really come from R2).
 

@@ -1,0 +1,196 @@
+---
+// A night's photos, 8 at a time. The arrows (or a swipe) slide in the next 8.
+// Pages that haven't been opened are `hidden`, so their photos aren't
+// downloaded until someone gets to them. Without JavaScript, all pages show.
+import PhotoTile from './Photo.astro';
+import type { Photo, Video } from '../lib/photos';
+
+interface Props {
+  id: string;
+  photos: Photo[];
+  clips?: Video[];
+}
+const { id, photos, clips = [] } = Astro.props;
+const PER_PAGE = 8;
+
+type Item = { photo: Photo; index: number } | { clip: Video };
+const items: Item[] = photos.map((photo, index) => ({ photo, index }));
+// videos close out the first page
+items.splice(Math.max(0, PER_PAGE - clips.length), 0, ...clips.map((clip) => ({ clip })));
+const pages = Array.from({ length: Math.ceil(items.length / PER_PAGE) }, (_, i) => items.slice(i * PER_PAGE, (i + 1) * PER_PAGE));
+const many = pages.length > 1;
+---
+
+<section class="pager" aria-label="Photos" data-total={items.length} data-per={PER_PAGE}>
+  <div class="stage">
+    {
+      pages.map((page, n) => (
+        <div class:list={['page', { many }]} hidden={n > 0}>
+          {page.map((item) =>
+            'clip' in item ? (
+              <video controls muted loop playsinline preload="none" poster={item.clip.poster} src={item.clip.src} width={item.clip.w} height={item.clip.h} aria-label={`Video: ${item.clip.label}`} />
+            ) : (
+              <button type="button" data-gallery={id} data-index={item.index} aria-label={`Enlarge photo ${item.index + 1} of ${photos.length}`}>
+                <PhotoTile photo={item.photo} alt="" eager={n === 0} sizes="(min-width: 760px) 270px, 50vw" />
+              </button>
+            ),
+          )}
+        </div>
+      ))
+    }
+    {
+      many && (
+        <>
+          <button type="button" class="arrow prev" aria-label="Previous photos" aria-disabled="true">←</button>
+          <button type="button" class="arrow next" aria-label="Next photos">→</button>
+        </>
+      )
+    }
+  </div>
+  {many && <p class="count" role="status">1–{PER_PAGE} of {items.length}</p>}
+  <noscript>
+    <style is:inline>
+      .pager .page[hidden] { display: grid !important; margin-top: 10px; }
+      .pager .arrow, .pager .count { display: none !important; }
+    </style>
+  </noscript>
+</section>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+  for (const root of document.querySelectorAll<HTMLElement>('.pager')) {
+    const stage = root.querySelector<HTMLElement>('.stage')!;
+    const pages = [...root.querySelectorAll<HTMLElement>('.page')];
+    const prev = root.querySelector<HTMLButtonElement>('.prev');
+    const next = root.querySelector<HTMLButtonElement>('.next');
+    const count = root.querySelector<HTMLElement>('.count');
+    if (!prev || !next || !count) continue;
+    const total = Number(root.dataset.total);
+    const per = Number(root.dataset.per);
+    let at = 0;
+    let moving = false;
+
+    const go = async (dir: 1 | -1) => {
+      const to = at + dir;
+      if (moving || !pages[to]) return;
+      moving = true;
+      const from = pages[at];
+      const into = pages[to];
+      at = to;
+      prev.setAttribute('aria-disabled', String(at === 0));
+      next.setAttribute('aria-disabled', String(at === pages.length - 1));
+      count.textContent = `${at * per + 1}–${Math.min((at + 1) * per, total)} of ${total}`;
+      from.querySelectorAll('video').forEach((v) => v.pause());
+      into.hidden = false;
+      if (!reduce.matches) {
+        from.classList.add('leaving');
+        const opts = { duration: 450, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' };
+        const gap = 'calc(100% + 10px)';
+        const out = from.animate({ transform: ['none', `translateX(calc(${-dir} * (${gap})))`] }, opts);
+        const inn = into.animate({ transform: [`translateX(calc(${dir} * (${gap})))`, 'none'] }, opts);
+        await Promise.allSettled([out.finished, inn.finished]);
+        from.classList.remove('leaving');
+      }
+      from.hidden = true;
+      moving = false;
+    };
+    prev.addEventListener('click', () => go(-1));
+    next.addEventListener('click', () => go(1));
+
+    // Swipe on touch screens. A swipe never counts as a tap on a photo.
+    let x = 0;
+    let y = 0;
+    let swiped = false;
+    stage.addEventListener('touchstart', (e) => {
+      swiped = false;
+      x = e.touches[0].clientX;
+      y = e.touches[0].clientY;
+    }, { passive: true });
+    stage.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - x;
+      const dy = e.changedTouches[0].clientY - y;
+      if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      swiped = true;
+      go(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    stage.addEventListener('click', (e) => {
+      if (!swiped) return;
+      swiped = false;
+      if (!(e.target as HTMLElement).closest('.arrow')) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }, true);
+  }
+</script>
+
+<style>
+  .stage { position: relative; overflow: clip; container-type: inline-size; touch-action: pan-y; }
+  .page {
+    --n: 4;
+    --gap: 10px;
+    --ratio: 1;
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    align-content: start;
+    gap: var(--gap);
+  }
+  .page[hidden] { display: none; }
+  /* a short last page keeps the height, so nothing below jumps */
+  .page.many { min-height: calc((100cqi - 3 * var(--gap)) / 4 * 2 + var(--gap)); }
+  .page.leaving { position: absolute; inset: 0; }
+  .page > * {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: var(--ratio);
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: none;
+    overflow: hidden;
+  }
+  .page button { cursor: zoom-in; }
+  .page button :global(.photo) { position: absolute; inset: 0; }
+  .page button :global(img) { transition: transform 0.5s var(--ease-out); }
+  .page button:hover :global(img) { transform: scale(1.04); }
+  .page button:focus-visible { outline-offset: -4px; }
+  .page video { object-fit: cover; background: var(--blush); }
+
+  .arrow {
+    position: absolute;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-top: -24px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 800;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+  }
+  .arrow:hover { background: var(--apricot); }
+  .arrow[aria-disabled='true'] { opacity: 0; pointer-events: none; }
+  .arrow[aria-disabled='true']:focus-visible { opacity: 0.5; }
+  .prev { left: 10px; }
+  .next { right: 10px; }
+  .count { margin: 10px 0 0; text-align: center; font-weight: 700; font-size: 0.92rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 760px) {
+    .page { --n: 2; --gap: 8px; --ratio: 4 / 3; }
+    .page.many { min-height: calc((100cqi - var(--gap)) / 2 * 3 / 4 * 4 + 3 * var(--gap)); }
+    .arrow { width: 44px; height: 44px; margin-top: -22px; }
+    .prev { left: 6px; }
+    .next { right: 6px; }
+  }
+</style>

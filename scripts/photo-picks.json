@@ -1,5 +1,5 @@
 {
-  "$comment": "Which originals in media/bake_nights/<source>/ go on the site. First photo = cover. Edit, then run `npm run photos:build`.",
+  "$comment": "Each event shows every photo in media/bake_nights/<source>/. The ones listed here come first (first = cover). To leave a photo out, add \"skip\": [\"IMG_1234.HEIC\"] to the event. Edit, then run `npm run photos:build`.",
   "events": {
     "2025-12-04-alice-in-wonderland": {
       "source": "1 __ Dec 4th - Alice in Wonderland",

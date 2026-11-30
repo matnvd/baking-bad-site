@@ -1,5 +1,7 @@
-// Turns the photos listed in scripts/photo-picks.json into web-sized images
-// and writes the manifest the site reads (src/data/photos.json).
+// Turns each event's photos into web-sized images and writes the manifest the
+// site reads (src/data/photos.json). Every photo in an event's source folder is
+// included: the ones listed in scripts/photo-picks.json come first (first =
+// cover), then the rest by filename. List a filename under "skip" to leave it out.
 //
 // Usage: npm run photos:build      (macOS: uses `sips` to read iPhone HEICs)
 //
@@ -13,8 +15,8 @@
 import sharp from 'sharp';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash, randomUUID } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir, cpus } from 'node:os';
 import { join } from 'node:path';
 
@@ -29,38 +31,56 @@ const CACHE = join(tmpdir(), 'bakingbad-photo-cache');
 const picks = JSON.parse(readFileSync('scripts/photo-picks.json', 'utf8'));
 mkdirSync(CACHE, { recursive: true });
 
+// Already-built photos are reused, so a rerun only processes new ones.
+const before = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : { events: {} };
+const known = new Map(Object.values(before.events).flat().map((p) => [p.id, p]));
+const IMAGE = /\.(heic|jpe?g|png)$/i;
+const byName = new Intl.Collator('en', { numeric: true }).compare;
+
 const hashOf = (file) => createHash('sha1').update(readFileSync(file)).digest('hex').slice(0, 12);
 
-// HEIC → full-size JPEG once (sharp can't decode iPhone HEVC images).
+// HEIC → full-size JPEG (sharp can't decode iPhone HEVC images). Callers delete
+// the temporary JPEG when done; hundreds of them would fill the disk.
 async function decoded(src, hash) {
   if (!/\.heic$/i.test(src)) return src;
-  const jpg = join(CACHE, `${hash}.jpg`);
-  if (!existsSync(jpg)) await run('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '92', src, '--out', jpg]);
+  // unique name: the same photo saved twice may be decoding at the same time
+  const jpg = join(CACHE, `${hash}-${randomUUID()}.jpg`);
+  await run('sips', ['-s', 'format', 'jpeg', '-s', 'formatOptions', '92', src, '--out', jpg]);
   return jpg;
+}
+
+async function upright(src, hash) {
+  const input = await decoded(src, hash);
+  // Auto-rotate from EXIF once, then reuse the upright buffer.
+  const out = await sharp(input).rotate().jpeg({ quality: 95 }).toBuffer({ resolveWithObject: true });
+  if (input !== src) rmSync(input, { force: true });
+  return out;
 }
 
 async function processPhoto(event, source, file) {
   const src = join(MEDIA, source, file);
   if (!existsSync(src)) throw new Error(`Missing ${src} (listed in photo-picks.json)`);
   const hash = hashOf(src);
-  const input = await decoded(src, hash);
+  const id = `${event}/${hash}`;
+  const built = (widths) => widths.every((w) => ['avif', 'webp'].every((ext) => existsSync(join(OUT, event, `${hash}-${w}.${ext}`))));
+  const old = known.get(id);
+  if (old && built(old.widths)) return old;
 
-  // Auto-rotate from EXIF once, then reuse the upright buffer.
-  const upright = await sharp(input).rotate().toBuffer({ resolveWithObject: true });
-  const { width, height } = upright.info;
+  const { data, info } = await upright(src, hash);
+  const { width, height } = info;
   const widths = WIDTHS.filter((w) => w < width).concat(width < WIDTHS.at(-1) ? [width] : []).slice(0, WIDTHS.length);
   mkdirSync(join(OUT, event), { recursive: true });
 
   for (const w of widths) {
     const base = join(OUT, event, `${hash}-${w}`);
-    if (!existsSync(`${base}.avif`)) await sharp(upright.data).resize({ width: w }).avif({ quality: 52, effort: 5 }).toFile(`${base}.avif`);
-    if (!existsSync(`${base}.webp`)) await sharp(upright.data).resize({ width: w }).webp({ quality: 78 }).toFile(`${base}.webp`);
+    if (!existsSync(`${base}.avif`)) await sharp(data).resize({ width: w }).avif({ quality: 52, effort: 5 }).toFile(`${base}.avif`);
+    if (!existsSync(`${base}.webp`)) await sharp(data).resize({ width: w }).webp({ quality: 78 }).toFile(`${base}.webp`);
   }
 
   // Average color, softened toward cream, used as the placeholder while the image loads.
-  const { channels } = await sharp(upright.data).resize(64).stats();
+  const { channels } = await sharp(data).resize(64).stats();
   const color = '#' + channels.slice(0, 3).map((c) => Math.round(c.mean * 0.7 + 250 * 0.3).toString(16).padStart(2, '0')).join('');
-  return { id: `${event}/${hash}`, w: width, h: height, color, widths, upright: upright.data };
+  return { id, w: width, h: height, color, widths };
 }
 
 async function pool(items, limit, fn) {
@@ -77,11 +97,14 @@ async function pool(items, limit, fn) {
   return results;
 }
 
-const jobs = Object.entries(picks.events).flatMap(([event, { source, photos }]) =>
-  photos.map((file) => ({ event, source, file })),
-);
+const jobs = Object.entries(picks.events).flatMap(([event, { source, photos, skip = [] }]) => {
+  const rest = readdirSync(join(MEDIA, source))
+    .filter((f) => IMAGE.test(f) && !photos.includes(f) && !skip.includes(f))
+    .sort(byName);
+  return [...photos, ...rest].map((file) => ({ event, source, file }));
+});
 console.log(`Processing ${jobs.length} photos…`);
-const done = await pool(jobs, Math.max(2, cpus().length - 2), async (job) => {
+const done = await pool(jobs, Math.min(6, Math.max(2, cpus().length - 2)), async (job) => {
   const r = await processPhoto(job.event, job.source, job.file);
   process.stdout.write('.');
   return { ...job, ...r };
@@ -90,7 +113,9 @@ process.stdout.write('\n');
 
 const events = {};
 for (const p of done) {
-  (events[p.event] ??= []).push({ id: p.id, w: p.w, h: p.h, color: p.color, widths: p.widths });
+  const list = (events[p.event] ??= []);
+  if (list.some((q) => q.id === p.id)) continue; // the same file saved twice
+  list.push({ id: p.id, w: p.w, h: p.h, color: p.color, widths: p.widths });
 }
 
 // Loader frames: small square crops of chosen covers.
@@ -102,7 +127,8 @@ for (const { event, photo } of picks.loader) {
   const hash = p.id.split('/')[1];
   const file = join(OUT, 'loader', `${hash}-${LOADER_SIZE}.webp`);
   if (!existsSync(file)) {
-    await sharp(p.upright).resize(LOADER_SIZE, LOADER_SIZE, { fit: 'cover', position: 'attention' }).webp({ quality: 72 }).toFile(file);
+    const { data } = await upright(join(MEDIA, p.source, p.file), hash);
+    await sharp(data).resize(LOADER_SIZE, LOADER_SIZE, { fit: 'cover', position: 'attention' }).webp({ quality: 72 }).toFile(file);
   }
   loader.push({ src: `/media/loader/${hash}-${LOADER_SIZE}.webp`, color: p.color });
 }
@@ -146,7 +172,10 @@ for (const v of picks.videos ?? []) {
 }
 if (videos.length) process.stdout.write('\n');
 
-writeFileSync(MANIFEST, JSON.stringify({ events, loader, videos }, null, 2) + '\n');
+// One photo per line, so the file stays readable in diffs.
+const lines = (list) => list.map((x) => `      ${JSON.stringify(x)}`).join(',\n');
+const eventsJson = Object.entries(events).map(([id, list]) => `    ${JSON.stringify(id)}: [\n${lines(list)}\n    ]`).join(',\n');
+writeFileSync(MANIFEST, `{\n  "events": {\n${eventsJson}\n  },\n  "loader": [\n${lines(loader)}\n  ],\n  "videos": [\n${lines(videos)}\n  ]\n}\n`);
 console.log(
-  `Wrote ${MANIFEST}: ${done.length} photos across ${Object.keys(events).length} events, ${loader.length} loader frames, ${videos.length} videos.`,
+  `Wrote ${MANIFEST}: ${Object.values(events).flat().length} photos across ${Object.keys(events).length} events, ${loader.length} loader frames, ${videos.length} videos.`,
 );

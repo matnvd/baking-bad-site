@@ -1,1402 +1,930 @@
 {
   "events": {
     "2025-12-04-alice-in-wonderland": [
-      {
-        "id": "2025-12-04-alice-in-wonderland/a7cb6fb3f9ea",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a69987",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/17c007cc41ae",
-        "w": 3024,
-        "h": 4032,
-        "color": "#8e8b88",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/0e9603273ad0",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a7998c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/b090b2ad58bd",
-        "w": 3024,
-        "h": 4032,
-        "color": "#978e85",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/a4257c6894dc",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b09b85",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/fccaa604523d",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a0968a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-04-alice-in-wonderland/d54575a95b8c",
-        "w": 3024,
-        "h": 4032,
-        "color": "#aba698",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2025-12-04-alice-in-wonderland/a7cb6fb3f9ea","w":3024,"h":4032,"color":"#a69987","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/17c007cc41ae","w":3024,"h":4032,"color":"#8e8b88","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/0e9603273ad0","w":3024,"h":4032,"color":"#a7998c","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/b090b2ad58bd","w":3024,"h":4032,"color":"#978e85","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/a4257c6894dc","w":3024,"h":4032,"color":"#b09b85","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/fccaa604523d","w":3024,"h":4032,"color":"#a0968a","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/d54575a95b8c","w":3024,"h":4032,"color":"#aba698","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/117142522169","w":3024,"h":4032,"color":"#8f8b84","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/3a96fb58c40e","w":3024,"h":4032,"color":"#8f8d89","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/c9ffbb284520","w":3024,"h":4032,"color":"#bca48e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/73efa2fbd348","w":3024,"h":4032,"color":"#b8a392","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/05b65dd760ba","w":3024,"h":4032,"color":"#a49283","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/f4500ab9e54a","w":3024,"h":4032,"color":"#a69282","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/a331f7e1a8f9","w":3024,"h":4032,"color":"#9a948a","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/ff6c2ca51d39","w":3024,"h":4032,"color":"#9f978e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/1ee4d5627721","w":3024,"h":4032,"color":"#b3ab93","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/bfa00fe02bb7","w":3024,"h":4032,"color":"#9b9891","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/8cbe725e449a","w":3024,"h":4032,"color":"#a69a90","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/1acfb64543df","w":3024,"h":4032,"color":"#a4998f","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/ddec88bb459e","w":3024,"h":4032,"color":"#a99a8e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/5f18a7edd162","w":3024,"h":4032,"color":"#a59689","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/62d4cecf3e78","w":3024,"h":4032,"color":"#a69e97","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/233af95ee000","w":3024,"h":4032,"color":"#a7a098","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/982ebbb3517c","w":3024,"h":4032,"color":"#8d8984","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/c0e207d0d5a1","w":3024,"h":4032,"color":"#9b9086","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/7bb8de4fde21","w":3024,"h":4032,"color":"#79766f","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/8f3f82a86c2b","w":3024,"h":4032,"color":"#7e7970","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/b0d2e716cdbb","w":3024,"h":4032,"color":"#968e85","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/0892d5fadd4c","w":3024,"h":4032,"color":"#a39889","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/cd3cfb108e07","w":3024,"h":4032,"color":"#8a847f","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/23997be8b4e5","w":3024,"h":4032,"color":"#8b847e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/df414e1dbf8c","w":3024,"h":4032,"color":"#ae9888","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/8f9e017706c2","w":3024,"h":4032,"color":"#a89583","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/f4b19737d21c","w":3024,"h":4032,"color":"#ad9986","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/3cacc2a0c265","w":3024,"h":4032,"color":"#9f9485","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/9ab7dc426fab","w":3024,"h":4032,"color":"#a99b88","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/0f8f6fdf78b7","w":3024,"h":4032,"color":"#979086","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/ec753e2da1bb","w":3024,"h":4032,"color":"#958e86","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/cc6cf693f00f","w":3024,"h":4032,"color":"#b4a18c","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/52da1cd225ce","w":3024,"h":4032,"color":"#b4a28e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/8e278c76bf92","w":3024,"h":4032,"color":"#b4a28e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/0f6788c503f5","w":3024,"h":4032,"color":"#7e7a73","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/78fb6bb54ef5","w":3024,"h":4032,"color":"#706c64","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/1072d468c2e7","w":3024,"h":4032,"color":"#706b64","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/2773d4653c78","w":3024,"h":4032,"color":"#a29687","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/ed410ed511a4","w":3024,"h":4032,"color":"#a79e95","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/b79b758fa32a","w":3024,"h":4032,"color":"#b19d83","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/c983d43a2d1a","w":3024,"h":4032,"color":"#7a766e","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/123946f98b3e","w":3024,"h":4032,"color":"#7c776c","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/17efe4342215","w":3024,"h":4032,"color":"#aaa7a2","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/ad4545cac4bc","w":3024,"h":4032,"color":"#908b86","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/de2e6b5c6a94","w":3024,"h":4032,"color":"#908b85","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/05632baed2e4","w":3024,"h":4032,"color":"#a7a095","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/4a5d3339928b","w":3024,"h":4032,"color":"#a0968b","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/af7666fc3424","w":3024,"h":4032,"color":"#c6b9a9","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/1d7de4a8be4c","w":3024,"h":4032,"color":"#b3aba1","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/1445a24115ec","w":2674,"h":3566,"color":"#b4aea4","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/9f3e11f1caaa","w":3024,"h":4032,"color":"#a79f93","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/aaa7644ab1f5","w":3024,"h":4032,"color":"#aeab9f","widths":[480,960,1600]},
+      {"id":"2025-12-04-alice-in-wonderland/b72b5fb38ebf","w":4032,"h":3024,"color":"#989287","widths":[480,960,1600]}
     ],
     "2025-12-06-christmas": [
-      {
-        "id": "2025-12-06-christmas/d6b83a5aa2c4",
-        "w": 5712,
-        "h": 4284,
-        "color": "#bfaf9b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/5e19b589b232",
-        "w": 4284,
-        "h": 5712,
-        "color": "#a6978c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/1db3ff2a179b",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b4a38f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/2dd6ff8f49a6",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9e968d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/d12c350f3485",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b0a7a0",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/014982c43ffd",
-        "w": 3024,
-        "h": 4032,
-        "color": "#bbac95",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2025-12-06-christmas/7210c297def9",
-        "w": 4284,
-        "h": 5712,
-        "color": "#b6afa4",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2025-12-06-christmas/d6b83a5aa2c4","w":5712,"h":4284,"color":"#bfaf9b","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/5e19b589b232","w":4284,"h":5712,"color":"#a6978c","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/1db3ff2a179b","w":3024,"h":4032,"color":"#b4a38f","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/2dd6ff8f49a6","w":3024,"h":4032,"color":"#9e968d","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/d12c350f3485","w":3024,"h":4032,"color":"#b0a7a0","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/014982c43ffd","w":3024,"h":4032,"color":"#bbac95","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/7210c297def9","w":4284,"h":5712,"color":"#b6afa4","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/2b86a6700af9","w":4284,"h":5712,"color":"#a5978c","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0adbb1243696","w":4284,"h":5712,"color":"#a5978d","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0f2af472fcdd","w":4284,"h":5712,"color":"#a8998e","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/d5af0d816a61","w":4284,"h":5712,"color":"#998f89","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/3f49fad88f7b","w":4284,"h":5712,"color":"#9e938e","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/1800957c8891","w":4284,"h":5712,"color":"#998f89","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/90fec9c2d316","w":3024,"h":4032,"color":"#a09890","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/a803ae94a69b","w":3024,"h":4032,"color":"#9f978f","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/be7efe8bb317","w":4284,"h":5712,"color":"#afa392","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/9a877cc0ff6c","w":5712,"h":4284,"color":"#b9ac9a","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/778f950a1606","w":5712,"h":4284,"color":"#b9ac9a","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/deb47eff95f1","w":5712,"h":4284,"color":"#bcac99","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/f8fb8b238a42","w":4284,"h":5712,"color":"#a09289","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/ca5772bea588","w":4284,"h":5712,"color":"#a29387","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/d7e958c3370f","w":3024,"h":4032,"color":"#a79b8c","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0a9467bc7d5a","w":3024,"h":4032,"color":"#a49b91","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0a3b8c3d36cc","w":3024,"h":4032,"color":"#a69d92","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/e8807d6865e0","w":3024,"h":4032,"color":"#aea79d","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/47927af82100","w":3024,"h":4032,"color":"#b5aca1","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/6f5f47c11c6f","w":3024,"h":4032,"color":"#b5a999","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/866026ed098a","w":3024,"h":4032,"color":"#b9ac98","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/72549da2e4b1","w":3024,"h":4032,"color":"#b7aa97","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/4328896aa23a","w":3024,"h":4032,"color":"#b5aca0","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/99d5dd89b31d","w":3024,"h":4032,"color":"#b3aa9e","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/6de6d670b9d4","w":3024,"h":4032,"color":"#bdb6ab","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/5ae00a085b46","w":3024,"h":4032,"color":"#aeaba6","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/376fbf37be56","w":3024,"h":4032,"color":"#ada699","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/9ea857ec3746","w":3024,"h":4032,"color":"#b2aea9","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/c57cef44aa8e","w":3024,"h":4032,"color":"#b1aea9","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/f7a0c76dcc4a","w":3024,"h":4032,"color":"#bcaf9e","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/d0eff08e1b2e","w":3024,"h":4032,"color":"#b9b1a2","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/7298532748f9","w":3024,"h":4032,"color":"#898680","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0dc8997f5d37","w":3024,"h":4032,"color":"#b4a597","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/22acb0f6b531","w":3024,"h":4032,"color":"#a09890","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/17cd6e6dacfa","w":3024,"h":4032,"color":"#acaaa6","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0c265b7964f5","w":3024,"h":4032,"color":"#aea7a1","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/ec7967d957e1","w":3024,"h":4032,"color":"#b9aa8b","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/d924f66e423b","w":3024,"h":4032,"color":"#b7aa95","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/96415c66f4bd","w":3024,"h":4032,"color":"#b8ab96","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/41c3795cb2e9","w":3024,"h":4032,"color":"#b3ae9d","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/37f7026fbc62","w":3024,"h":4032,"color":"#b4a897","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/6ddc2e48d698","w":3024,"h":4032,"color":"#b7a997","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/0c17372af0fb","w":3024,"h":4032,"color":"#b2a99a","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/07804a1e2158","w":3024,"h":4032,"color":"#b3a897","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/6664f0c94325","w":3024,"h":4032,"color":"#a79b92","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/e11a298333dc","w":3024,"h":4032,"color":"#a69991","widths":[480,960,1600]},
+      {"id":"2025-12-06-christmas/7adbb0dd7c44","w":3024,"h":4032,"color":"#baac96","widths":[480,960,1600]}
     ],
     "2026-02-12-to-all-the-boys": [
-      {
-        "id": "2026-02-12-to-all-the-boys/6c44406cdf8e",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a69f92",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-12-to-all-the-boys/ef20b59f6d46",
-        "w": 4284,
-        "h": 5712,
-        "color": "#a6a09b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-12-to-all-the-boys/2e27439fef0f",
-        "w": 4284,
-        "h": 5712,
-        "color": "#aea396",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-12-to-all-the-boys/6d2fcebf4f11",
-        "w": 4284,
-        "h": 5712,
-        "color": "#9c938c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-12-to-all-the-boys/939bf47d4f6c",
-        "w": 3024,
-        "h": 4032,
-        "color": "#bcb0a5",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-12-to-all-the-boys/44c267430097",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ada59b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-02-12-to-all-the-boys/6c44406cdf8e","w":3024,"h":4032,"color":"#a69f92","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/ef20b59f6d46","w":4284,"h":5712,"color":"#a6a09b","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/2e27439fef0f","w":4284,"h":5712,"color":"#aea396","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/6d2fcebf4f11","w":4284,"h":5712,"color":"#9c938c","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/939bf47d4f6c","w":3024,"h":4032,"color":"#bcb0a5","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/44c267430097","w":3024,"h":4032,"color":"#ada59b","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/6642bec530f8","w":4284,"h":5712,"color":"#9e968c","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/e73312d549d4","w":4284,"h":5712,"color":"#9f978f","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/20dcad5cfe28","w":4284,"h":5712,"color":"#a79d95","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/7c0040b3fbf6","w":4284,"h":5712,"color":"#aba6a1","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/a16c714ec907","w":4284,"h":5712,"color":"#a59d97","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/428649226a32","w":3024,"h":4032,"color":"#a39a89","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/364c587e5bc2","w":3024,"h":4032,"color":"#a7a099","widths":[480,960,1600]},
+      {"id":"2026-02-12-to-all-the-boys/93f6c8b56f9f","w":3024,"h":4032,"color":"#aea198","widths":[480,960,1600]}
     ],
     "2026-02-26-when-harry-met-sally": [
-      {
-        "id": "2026-02-26-when-harry-met-sally/49fa8b119b21",
-        "w": 3024,
-        "h": 4032,
-        "color": "#aaa099",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/1c59e28456da",
-        "w": 3024,
-        "h": 4032,
-        "color": "#928e86",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/cbb6bf4d4d7f",
-        "w": 3024,
-        "h": 4032,
-        "color": "#888883",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/6cedb6a34242",
-        "w": 3024,
-        "h": 4032,
-        "color": "#afa598",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/a6947ff698a5",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9f9487",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/7e0890aee06a",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9c9088",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-02-26-when-harry-met-sally/9b1c1f6d37c5",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b6a996",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-02-26-when-harry-met-sally/49fa8b119b21","w":3024,"h":4032,"color":"#aaa099","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/1c59e28456da","w":3024,"h":4032,"color":"#928e86","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/cbb6bf4d4d7f","w":3024,"h":4032,"color":"#888883","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6cedb6a34242","w":3024,"h":4032,"color":"#afa598","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/a6947ff698a5","w":3024,"h":4032,"color":"#9f9487","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/7e0890aee06a","w":3024,"h":4032,"color":"#9c9088","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/9b1c1f6d37c5","w":3024,"h":4032,"color":"#b6a996","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/e900db025716","w":4032,"h":3024,"color":"#929088","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/7e01c3e3b8bc","w":4032,"h":3024,"color":"#86847e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/aa92009e089a","w":3024,"h":4032,"color":"#b7b2a4","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/35196f703a65","w":3024,"h":4032,"color":"#b8b1a4","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/d8c7249e0f91","w":3024,"h":4032,"color":"#a2938a","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c3ff280edc25","w":3024,"h":4032,"color":"#c0b6a1","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/4052c15da946","w":3024,"h":4032,"color":"#b7b1a6","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/957f91010f76","w":4032,"h":3024,"color":"#c1b9a6","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6a1c1ff2971f","w":3024,"h":4032,"color":"#b4afa5","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/ce102080a2f0","w":3024,"h":4032,"color":"#a9a196","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/268912ee46f2","w":3024,"h":4032,"color":"#a69e92","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/97fd6dae3359","w":3024,"h":4032,"color":"#a19888","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/08c93fc04883","w":3024,"h":4032,"color":"#9e978d","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/a61514f71691","w":3024,"h":4032,"color":"#a0988e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/1076620fc1c6","w":3024,"h":4032,"color":"#aea393","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/430121c05d40","w":3024,"h":4032,"color":"#b6ab9b","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/64a6bb49d3a4","w":3024,"h":4032,"color":"#b9a597","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/3cc4ce427715","w":3024,"h":4032,"color":"#a2988e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c6082bafe8ad","w":3024,"h":4032,"color":"#bcb1a1","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/66429fca4f4c","w":3024,"h":4032,"color":"#b7b1a4","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6e5751224d1f","w":3024,"h":4032,"color":"#b3a796","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/1405e41284e4","w":3024,"h":4032,"color":"#aa9d89","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6fd9e46d485e","w":3024,"h":4032,"color":"#a39789","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c4e44fac1b37","w":4032,"h":3024,"color":"#a6a189","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/fe94428d2769","w":3024,"h":4032,"color":"#aa9989","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/d8aa72ca13ab","w":3024,"h":4032,"color":"#b2a793","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/3c291ddf0795","w":3024,"h":4032,"color":"#b4a59c","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/0eb44f46ce34","w":3024,"h":4032,"color":"#aca192","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/dcdf4dd60d19","w":3024,"h":4032,"color":"#afa695","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/91c79b7b149f","w":3024,"h":4032,"color":"#a9a190","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/2ad31f24af6d","w":3024,"h":4032,"color":"#a89e91","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/30658a31ee81","w":3024,"h":4032,"color":"#a89e92","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/7ef4ff4986e9","w":3024,"h":4032,"color":"#a79f92","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/33eccf24df6d","w":3024,"h":4032,"color":"#b6ac9a","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/368d38b723a3","w":3024,"h":4032,"color":"#aba191","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/9ae5317112ea","w":3024,"h":4032,"color":"#aba191","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c64f558806fe","w":3024,"h":4032,"color":"#b7ad9f","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/df46fa339e58","w":3024,"h":4032,"color":"#b6aa98","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/63d3dbcd5897","w":3024,"h":4032,"color":"#9f9487","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/e456287452c3","w":3024,"h":4032,"color":"#ada395","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/bca7a00006fc","w":3024,"h":4032,"color":"#aea396","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/f8e8ab647156","w":3024,"h":4032,"color":"#aba08f","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/90aadc5d9b16","w":3024,"h":4032,"color":"#aba292","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/f9f437641070","w":3024,"h":4032,"color":"#ab9e8f","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/4e810e1a6aac","w":3024,"h":4032,"color":"#a9a590","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/3b363e2e4a04","w":3024,"h":4032,"color":"#b1a998","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/b6663ae3d74f","w":3024,"h":4032,"color":"#9e928a","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/91213dac9745","w":3024,"h":4032,"color":"#93928b","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/9a5100c019ed","w":3024,"h":4032,"color":"#968e85","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/70444ac6b894","w":3024,"h":4032,"color":"#968d85","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/fc8f578c340a","w":3024,"h":4032,"color":"#988f86","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/2fcc6ced7732","w":4032,"h":3024,"color":"#9d8e7d","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/1fa5b02b620c","w":4032,"h":3024,"color":"#9d8d7c","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/9b389dedba81","w":3024,"h":4032,"color":"#ac9e86","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/89f66aee594c","w":3024,"h":4032,"color":"#938a82","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/ee82fc566bed","w":3024,"h":4032,"color":"#9e9088","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/706aa15f2398","w":3024,"h":4032,"color":"#9e9087","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/2c576b46e0a2","w":3024,"h":4032,"color":"#8c837a","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/59623afafe26","w":3024,"h":4032,"color":"#8c8379","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/5de097903911","w":3024,"h":4032,"color":"#97877b","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/3a6e886f9bc9","w":3024,"h":4032,"color":"#938579","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6e5fa58b43d6","w":3024,"h":4032,"color":"#b2aca7","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/1d41f3c261c9","w":3024,"h":4032,"color":"#b0aaa6","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/ff046b7e84b5","w":3024,"h":4032,"color":"#b1ada8","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/5f2fdeef669b","w":3024,"h":4032,"color":"#aca9a7","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/7aa7cd0fb59e","w":3024,"h":4032,"color":"#adaaa5","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/b19201d13ea4","w":3024,"h":4032,"color":"#9a928c","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/a70997df3397","w":3024,"h":4032,"color":"#9c938b","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/ec619251ca0d","w":3024,"h":4032,"color":"#9c948b","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/61d223360d70","w":3024,"h":4032,"color":"#a1988e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/4bd896b7e7ab","w":3024,"h":4032,"color":"#9f968d","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/ae4f047c10a0","w":3024,"h":4032,"color":"#9d9389","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6a27cd4b7fb0","w":3024,"h":4032,"color":"#9d9389","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/8c42a290991d","w":4032,"h":3024,"color":"#b8b2a9","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/4505ba8830b2","w":3024,"h":4032,"color":"#9e9384","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c01d9997d0b4","w":3024,"h":4032,"color":"#9e9384","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/8553ddcfc892","w":3024,"h":4032,"color":"#948b85","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/c3539aa4384f","w":3024,"h":4032,"color":"#968c87","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/7a748980434b","w":3024,"h":4032,"color":"#9d978e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/46a039f8ed5e","w":3024,"h":4032,"color":"#a09d93","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/a5c9f0f483fc","w":3024,"h":4032,"color":"#9f9d8e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/674f235284ba","w":3024,"h":4032,"color":"#a3998e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/66c4e897decd","w":3024,"h":4032,"color":"#99988d","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/69b631020ce1","w":3024,"h":4032,"color":"#a6a191","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/126fccb3aeda","w":3024,"h":4032,"color":"#a8a28e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/cc39b87353d8","w":3024,"h":4032,"color":"#a59e8e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/f8af7ce4141e","w":3024,"h":4032,"color":"#a59787","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/6b475c516382","w":3024,"h":4032,"color":"#9f9a8e","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/e440d268ca6d","w":3024,"h":4032,"color":"#aa9b8d","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/56c61c64f532","w":3024,"h":4032,"color":"#999085","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/0bec0e69207f","w":3024,"h":4032,"color":"#9d9387","widths":[480,960,1600]},
+      {"id":"2026-02-26-when-harry-met-sally/00c6659bdde5","w":3024,"h":4032,"color":"#9c9387","widths":[480,960,1600]}
     ],
     "2026-03-19-tasa": [
-      {
-        "id": "2026-03-19-tasa/b0db4fb13872",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a89d8e",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/9971ecee88d7",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a89f96",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/87dca9c0a272",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b4a89d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/9193efc11b71",
-        "w": 4284,
-        "h": 5712,
-        "color": "#8f8783",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/3f1891f33a64",
-        "w": 4284,
-        "h": 5712,
-        "color": "#97887c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/04accfacf45b",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b1a398",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-19-tasa/bde7c518f846",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9e9281",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-03-19-tasa/b0db4fb13872","w":3024,"h":4032,"color":"#a89d8e","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/9971ecee88d7","w":3024,"h":4032,"color":"#a89f96","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/87dca9c0a272","w":3024,"h":4032,"color":"#b4a89d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/9193efc11b71","w":4284,"h":5712,"color":"#8f8783","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/3f1891f33a64","w":4284,"h":5712,"color":"#97887c","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/04accfacf45b","w":3024,"h":4032,"color":"#b1a398","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/bde7c518f846","w":3024,"h":4032,"color":"#9e9281","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/ee9d0c60db38","w":4284,"h":5712,"color":"#96877b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/232054ec162e","w":4284,"h":5712,"color":"#96877b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/55347b6f9337","w":4284,"h":5712,"color":"#8f877f","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/be2937abb1b0","w":4284,"h":5712,"color":"#908880","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/9b602a32e464","w":4284,"h":5712,"color":"#90877e","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/73de618564ca","w":4284,"h":5712,"color":"#90877d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/ae579a5a52b7","w":4284,"h":5712,"color":"#998881","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/e3eac2b791b6","w":4284,"h":5712,"color":"#998b81","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/a5bef0d9d673","w":4284,"h":5712,"color":"#96887e","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/9ea1453660ea","w":4284,"h":5712,"color":"#908883","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/0b688b4ec9bf","w":4284,"h":5712,"color":"#a49991","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/bc826e940862","w":4284,"h":5712,"color":"#a89b92","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/4fd4e4f28ca6","w":4284,"h":5712,"color":"#a99d94","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/886704292ef8","w":4284,"h":5712,"color":"#a69b91","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/47c2bb182ab4","w":4284,"h":5712,"color":"#a79b92","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/6aea83b874f7","w":4284,"h":5712,"color":"#a69a91","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/3a5fd8a13e20","w":3024,"h":4032,"color":"#ada79b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/a40d384e0c99","w":3024,"h":4032,"color":"#9d948b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/bc4a86e02ddc","w":3024,"h":4032,"color":"#a59b91","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/4e77fe4ad991","w":3024,"h":4032,"color":"#a49b90","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/da62748ca7c3","w":3024,"h":4032,"color":"#a79f98","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/d5f74cf12412","w":3024,"h":4032,"color":"#a29993","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/e7bdea9a669d","w":3024,"h":4032,"color":"#b5aba1","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/be0079a1db40","w":3024,"h":4032,"color":"#b7ada1","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/10280464b52c","w":3024,"h":4032,"color":"#b6ae9f","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/4b2e44ae439e","w":3024,"h":4032,"color":"#a9a397","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/1dbd2a15df8e","w":3024,"h":4032,"color":"#b0a79b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/69defa5535e3","w":3024,"h":4032,"color":"#b6ab9d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/0528d5b7a3a4","w":3024,"h":4032,"color":"#b3a99d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/00fe99eb07c4","w":3024,"h":4032,"color":"#b0a89c","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/fcd8b1f0be18","w":3024,"h":4032,"color":"#aea491","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/9a626b2f6fae","w":3024,"h":4032,"color":"#b8a292","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/8aa728ac4669","w":3024,"h":4032,"color":"#b2b1ab","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/dd9370a65cdd","w":3024,"h":4032,"color":"#b5a18d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/0e50be931820","w":3024,"h":4032,"color":"#b7a68e","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/b31d286da4cf","w":3024,"h":4032,"color":"#b1a79a","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/21946605c90a","w":3024,"h":4032,"color":"#ada18f","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/d1af83769c27","w":3024,"h":4032,"color":"#b6ab95","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/422be44bfeee","w":3024,"h":4032,"color":"#b0aba0","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/bed19d24f78d","w":3024,"h":4032,"color":"#a4978d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/a43d83f9cbc0","w":3024,"h":4032,"color":"#a49a8b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/c15a88811c15","w":3024,"h":4032,"color":"#a99e8e","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/5d5a34b4af0d","w":3024,"h":4032,"color":"#9e9282","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/b68e68fc4a59","w":3024,"h":4032,"color":"#a4998b","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/b45e381696c3","w":4284,"h":5712,"color":"#ad9f93","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/82e2ca8d95da","w":4284,"h":5712,"color":"#a59e96","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/1241f2106859","w":4284,"h":5712,"color":"#aaa49f","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/a80400a20df6","w":3024,"h":4032,"color":"#aa9a90","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/c51db286cfe0","w":5712,"h":4284,"color":"#99938d","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/83f57a12f862","w":5712,"h":4284,"color":"#9d958f","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/7e07398810fe","w":3024,"h":4032,"color":"#9d9488","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/df308f1426a0","w":4284,"h":5712,"color":"#b4a695","widths":[480,960,1600]},
+      {"id":"2026-03-19-tasa/80f006698087","w":4284,"h":5712,"color":"#a99c8d","widths":[480,960,1600]}
     ],
     "2026-03-26-cla": [
-      {
-        "id": "2026-03-26-cla/a33c24f17782",
-        "w": 5712,
-        "h": 4284,
-        "color": "#c8b18b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/e24eca34a25d",
-        "w": 4284,
-        "h": 5712,
-        "color": "#bda189",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/81c522ec3ddf",
-        "w": 5712,
-        "h": 4284,
-        "color": "#a99c90",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/862c0cdd0d76",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a39888",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/c1594166ac2e",
-        "w": 5712,
-        "h": 4284,
-        "color": "#a4998a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/566f44686b6c",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b0a693",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-03-26-cla/6302a9b5dd7f",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ad9e8e",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-03-26-cla/a33c24f17782","w":5712,"h":4284,"color":"#c8b18b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/e24eca34a25d","w":4284,"h":5712,"color":"#bda189","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/81c522ec3ddf","w":5712,"h":4284,"color":"#a99c90","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/862c0cdd0d76","w":3024,"h":4032,"color":"#a39888","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/c1594166ac2e","w":5712,"h":4284,"color":"#a4998a","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/566f44686b6c","w":3024,"h":4032,"color":"#b0a693","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/6302a9b5dd7f","w":3024,"h":4032,"color":"#ad9e8e","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/7740ce035b42","w":5712,"h":4284,"color":"#c6b08a","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/4508274756f0","w":4284,"h":5712,"color":"#9c9892","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3693dd3d79c8","w":4284,"h":5712,"color":"#a69f98","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/fe4449d67378","w":5712,"h":4284,"color":"#a69990","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/0b932008afd0","w":5712,"h":4284,"color":"#a69990","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/7df3bfb7eab4","w":5712,"h":4284,"color":"#aa9c8d","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/b53f5612588a","w":5712,"h":4284,"color":"#ae9e8f","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/9653b2d7e4f6","w":5712,"h":4284,"color":"#ad9e8f","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/968c21090b4e","w":5712,"h":4284,"color":"#a78782","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/e35574b6d63d","w":5712,"h":4284,"color":"#aa8984","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3c0d76588e6e","w":5712,"h":4284,"color":"#ab8a85","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/85a27f69d39d","w":4284,"h":5712,"color":"#c8b290","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/999711b87a25","w":4284,"h":5712,"color":"#a49385","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/025f1670013c","w":4284,"h":5712,"color":"#a49384","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/860f52ad1d6b","w":4284,"h":5712,"color":"#bb9b82","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/d145d128b534","w":4284,"h":5712,"color":"#bca189","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/aff2be72d3b4","w":4284,"h":5712,"color":"#a3988b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/91af53737145","w":4284,"h":5712,"color":"#a3988b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/16c54bd62861","w":5712,"h":4284,"color":"#a59b8c","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/8f2ae2b70188","w":4284,"h":5712,"color":"#a0928b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/a75014805e09","w":4284,"h":5712,"color":"#9d8f89","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/af93527d3651","w":4284,"h":5712,"color":"#a19185","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/38d90566c0a8","w":4284,"h":5712,"color":"#a09084","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/4c0be79481a0","w":4284,"h":5712,"color":"#a39684","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/a9f232764de3","w":5712,"h":4284,"color":"#a69885","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/04c5d0217f38","w":5712,"h":4284,"color":"#a99b90","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/9b01e6cede88","w":5712,"h":4284,"color":"#aa9c91","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/e49beb498297","w":5712,"h":4284,"color":"#ac9e91","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/f4e3b5247880","w":5712,"h":4284,"color":"#ac9e91","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/9101dabc653f","w":3024,"h":4032,"color":"#af9d8d","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/09f217fb7375","w":3024,"h":4032,"color":"#b1a395","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/e080f844e92a","w":3024,"h":4032,"color":"#a49888","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/0b456a02c41e","w":3024,"h":4032,"color":"#b3b0ab","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/c0226c7d0a25","w":3024,"h":4032,"color":"#a29992","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/9cdd585f12b7","w":3024,"h":4032,"color":"#9b9187","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/ac770db1a3fd","w":3024,"h":4032,"color":"#a1968a","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3428353d55ea","w":3024,"h":4032,"color":"#b29e89","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/5098e53331bc","w":3024,"h":4032,"color":"#a49484","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/46540808e248","w":3024,"h":4032,"color":"#a89587","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/15135b34641e","w":3024,"h":4032,"color":"#a99383","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/df7859923e4c","w":3024,"h":4032,"color":"#918b84","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/d4ef76fc0c9e","w":3024,"h":4032,"color":"#aa9c90","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/0e363396d497","w":3024,"h":4032,"color":"#9a9187","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/1a4481892b80","w":3024,"h":4032,"color":"#a3978c","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/813d1464be34","w":3024,"h":4032,"color":"#aea8a0","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3e6aff4e1109","w":3024,"h":4032,"color":"#b3a391","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/fa9b0d0d9af0","w":3024,"h":4032,"color":"#aea48e","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/5bd1159864fd","w":3024,"h":4032,"color":"#aba091","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/89485d7fba13","w":3024,"h":4032,"color":"#ae9788","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/75e25b545211","w":3024,"h":4032,"color":"#aaa299","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/cd614dde6c38","w":3024,"h":4032,"color":"#b8ae9e","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/7ee9bca64373","w":3024,"h":4032,"color":"#ab9f92","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/c9d2a55190cb","w":3024,"h":4032,"color":"#b3aa9b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/cfa9381264f2","w":3024,"h":4032,"color":"#aaa193","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/eacbe0037697","w":3024,"h":4032,"color":"#baad99","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/637d5aba6f16","w":3024,"h":4032,"color":"#afa08b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/26f69b44bf17","w":3024,"h":4032,"color":"#a89a88","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/27c998d1a1cb","w":3024,"h":4032,"color":"#9a9288","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/66400aedb8b6","w":3024,"h":4032,"color":"#9c8e7c","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/5087f30f4c01","w":3024,"h":4032,"color":"#ad9d8d","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/463ca3e2940d","w":3024,"h":4032,"color":"#b8a28a","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/e36d801e093b","w":3024,"h":4032,"color":"#b8a286","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/b7ee1f92731a","w":3024,"h":4032,"color":"#b7a186","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/d1dd56c67201","w":3024,"h":4032,"color":"#b1a28c","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/1a161881c24d","w":4032,"h":3024,"color":"#ab9f8b","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3b33b2ac76f9","w":4032,"h":3024,"color":"#bbad93","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/b1d8d3fe5301","w":4032,"h":3024,"color":"#a59c90","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/d0d1fea074fb","w":3024,"h":4032,"color":"#a39b8e","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/ac2a7a0b63d6","w":3024,"h":4032,"color":"#9a9388","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/a921908e6c8a","w":3024,"h":4032,"color":"#bba689","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/a016007a5426","w":4284,"h":5712,"color":"#b6a998","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/d732d8d4ce94","w":3024,"h":4032,"color":"#b6a284","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/3051129fc032","w":3024,"h":4032,"color":"#b3a17f","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/b0db4de7112e","w":3024,"h":4032,"color":"#bfaa91","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/188ceb0eb7cc","w":3024,"h":4032,"color":"#bfaa92","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/a652ff8e395d","w":4284,"h":5712,"color":"#b6a489","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/1f90fa2f4b4b","w":4284,"h":5712,"color":"#b7a48a","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/4dcd96b1bd61","w":3024,"h":4032,"color":"#9f8e6f","widths":[480,960,1600]},
+      {"id":"2026-03-26-cla/12be889b72db","w":3024,"h":4032,"color":"#a7926f","widths":[480,960,1600]}
     ],
     "2026-04-02-vsa": [
-      {
-        "id": "2026-04-02-vsa/d909d81ea610",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b8b470",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/3fd94ad134a3",
-        "w": 4032,
-        "h": 3024,
-        "color": "#9e9980",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/9544c70e1795",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b2af72",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/894d2a5becaa",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9b977b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/10677feca2ef",
-        "w": 3024,
-        "h": 4032,
-        "color": "#98917c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/ee8701401544",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9f988f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-02-vsa/6b8eb3ea9c5b",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a29c96",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-04-02-vsa/d909d81ea610","w":3024,"h":4032,"color":"#b8b470","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/3fd94ad134a3","w":4032,"h":3024,"color":"#9e9980","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/9544c70e1795","w":3024,"h":4032,"color":"#b2af72","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/894d2a5becaa","w":3024,"h":4032,"color":"#9b977b","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/10677feca2ef","w":3024,"h":4032,"color":"#98917c","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/ee8701401544","w":3024,"h":4032,"color":"#9f988f","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/6b8eb3ea9c5b","w":3024,"h":4032,"color":"#a29c96","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/54e3cff31b19","w":3024,"h":4032,"color":"#aba193","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/1688791734c5","w":3024,"h":4032,"color":"#b9af9a","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/663b7c12c24f","w":3024,"h":4032,"color":"#a8a196","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/0b51b555c3a7","w":3024,"h":4032,"color":"#aaa599","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/f7491e83178c","w":3024,"h":4032,"color":"#aaa499","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/dbd358eb4423","w":3024,"h":4032,"color":"#a5a597","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/b184e6271f16","w":3024,"h":4032,"color":"#b0a391","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/8545d23eed4f","w":3024,"h":4032,"color":"#b0a593","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/91669f2746ff","w":3024,"h":4032,"color":"#a9a490","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/34eb0f9b0b0f","w":3024,"h":4032,"color":"#aea58f","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/cf1202c36837","w":3024,"h":4032,"color":"#b7af97","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/f721841dff25","w":3024,"h":4032,"color":"#b7b197","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/f13ec1f3f346","w":3024,"h":4032,"color":"#b2ac92","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/05d1dfc4192f","w":3024,"h":4032,"color":"#a39e87","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/94533360abd3","w":3024,"h":4032,"color":"#aaa897","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/b9ec6722cc41","w":3024,"h":4032,"color":"#969281","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/fddfd39dc3b5","w":3024,"h":4032,"color":"#9e9984","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/f27328c90ab6","w":3024,"h":4032,"color":"#9e9993","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/51ba2c37fe0a","w":3024,"h":4032,"color":"#a79e92","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/2ffbb58dd06d","w":4032,"h":3024,"color":"#a2a17c","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/6d2e7823e477","w":3024,"h":4032,"color":"#a9a892","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/eaf8cc67b6fc","w":3024,"h":4032,"color":"#a6a796","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/c4bc3d1a792f","w":3024,"h":4032,"color":"#89867b","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/8168f8ea905b","w":3024,"h":4032,"color":"#a7a387","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/dfceae25306b","w":3024,"h":4032,"color":"#a7a388","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/1e4f58a56245","w":3024,"h":4032,"color":"#8f8c83","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/e5cd02c50732","w":3024,"h":4032,"color":"#aba493","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/93fca9830626","w":3024,"h":4032,"color":"#a7a48e","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/56efe68c1878","w":3024,"h":4032,"color":"#a5a181","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/1e00df4ba729","w":3024,"h":4032,"color":"#a6a18d","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/5147ea42fd80","w":3024,"h":4032,"color":"#9c998c","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/a2a437db88de","w":3024,"h":4032,"color":"#9a9586","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/8debdaa52f59","w":3024,"h":4032,"color":"#a09c90","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/b7cb1dd7cded","w":3024,"h":4032,"color":"#9a968a","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/80d49a8a6032","w":3024,"h":4032,"color":"#a69e94","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/0843456518ce","w":3024,"h":4032,"color":"#a69f94","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/c034ce825bd7","w":3024,"h":4032,"color":"#9e978f","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/2dabf4be0220","w":3024,"h":4032,"color":"#bab0a2","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/8a3fbec7fab3","w":3024,"h":4032,"color":"#a0978c","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/f5e1da5ac4dc","w":3024,"h":4032,"color":"#a19c96","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/706ad4f7655c","w":3024,"h":4032,"color":"#a49b8d","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/8f9a1944cbf0","w":3024,"h":4032,"color":"#a49b8d","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/83bf55071275","w":3024,"h":4032,"color":"#aaa6a0","widths":[480,960,1600]},
+      {"id":"2026-04-02-vsa/3671c7f6d5bd","w":3024,"h":4032,"color":"#9f9995","widths":[480,960,1600]}
     ],
     "2026-04-03-pfc": [
-      {
-        "id": "2026-04-03-pfc/e379cbf37025",
-        "w": 4284,
-        "h": 5712,
-        "color": "#ab9c80",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/475644feb002",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a69b8a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/d6ffe5f03a97",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a49889",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/f3d0684a2f91",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ad9e8d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/9d89a9007d35",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a89c81",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/d7bdedb6a5f5",
-        "w": 5712,
-        "h": 4284,
-        "color": "#958a81",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-03-pfc/fbc20816b15d",
-        "w": 3024,
-        "h": 4032,
-        "color": "#978f86",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-04-03-pfc/e379cbf37025","w":4284,"h":5712,"color":"#ab9c80","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/475644feb002","w":3024,"h":4032,"color":"#a69b8a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/d6ffe5f03a97","w":3024,"h":4032,"color":"#a49889","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/f3d0684a2f91","w":3024,"h":4032,"color":"#ad9e8d","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/9d89a9007d35","w":3024,"h":4032,"color":"#a89c81","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/d7bdedb6a5f5","w":5712,"h":4284,"color":"#958a81","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/fbc20816b15d","w":3024,"h":4032,"color":"#978f86","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/d6f94a7fca71","w":4284,"h":5712,"color":"#9c928a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/a6c39a1495a7","w":5712,"h":4284,"color":"#8a827b","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/f9061d6930a9","w":5712,"h":4284,"color":"#90877e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/eeffe4ef5a89","w":5712,"h":4284,"color":"#8d847c","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/ddcb15943907","w":4284,"h":5712,"color":"#9b9288","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/18712f9a807e","w":4284,"h":5712,"color":"#988f87","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/8fabf26be4d7","w":3024,"h":4032,"color":"#a59b8e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/f18f80b7f12e","w":3024,"h":4032,"color":"#a69b8e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/dbe347cffe34","w":3024,"h":4032,"color":"#b1a89a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/b434a4e8795f","w":3024,"h":4032,"color":"#b1a89b","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/a0236d0038da","w":5712,"h":4284,"color":"#958d84","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/6eb8863fc12c","w":4284,"h":5712,"color":"#a39588","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/0d0c067b2112","w":4284,"h":5712,"color":"#a5988b","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/742c4830019a","w":3024,"h":4032,"color":"#a69b91","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/535b20fac18c","w":4284,"h":5712,"color":"#a6997f","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/fd10878c94e2","w":4284,"h":5712,"color":"#a49a94","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/f260b93827d3","w":4284,"h":5712,"color":"#91877e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/957c985f3a16","w":4284,"h":5712,"color":"#999088","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/1d2390211328","w":4284,"h":5712,"color":"#999087","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/0049a9df714e","w":4284,"h":5712,"color":"#a59b80","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/b2b89a27bbf0","w":5712,"h":4284,"color":"#958a82","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/b2782bb187a3","w":4284,"h":5712,"color":"#99908a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/158396843a16","w":4284,"h":5712,"color":"#998f87","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/5bde63cbd992","w":4284,"h":5712,"color":"#9c928a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/8a53a2db1d65","w":3024,"h":4032,"color":"#a8a299","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/adc1f07f5093","w":3024,"h":4032,"color":"#a69f94","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/4eb2af232503","w":3024,"h":4032,"color":"#a29b8d","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/d3d023c72583","w":3024,"h":4032,"color":"#9e9785","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/e9ac2e7d5946","w":3024,"h":4032,"color":"#b49787","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/be17eeb49437","w":3024,"h":4032,"color":"#a4988c","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/21ab721e9c57","w":3024,"h":4032,"color":"#9d968c","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/253d21267055","w":3024,"h":4032,"color":"#a0988d","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/a4ece29c8667","w":3024,"h":4032,"color":"#9d9a95","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/0169ce0126e6","w":3024,"h":4032,"color":"#a49b8c","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/9b9ff5a9e42d","w":4032,"h":3024,"color":"#9e8f80","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/0dab1a298f0b","w":3024,"h":4032,"color":"#a7978d","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/369f8334c189","w":3024,"h":4032,"color":"#a2958f","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/af0d246ca0bb","w":3024,"h":4032,"color":"#9c9791","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/69bf4d94dcf7","w":3024,"h":4032,"color":"#a5a099","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/2d44b46e7917","w":3024,"h":4032,"color":"#a89388","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/1aac8ad9a7a4","w":3024,"h":4032,"color":"#a7a39a","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/01c2cda43353","w":3024,"h":4032,"color":"#a1998b","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/c1635e21ff07","w":3024,"h":4032,"color":"#ad9f8e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/a550c71871fc","w":3024,"h":4032,"color":"#ad9a85","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/abb6e6eeb6f0","w":3024,"h":4032,"color":"#aa9484","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/59cf9f4f23ab","w":3024,"h":4032,"color":"#b49b87","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/7f657bd3260b","w":3024,"h":4032,"color":"#959188","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/99bbe1ebca57","w":3024,"h":4032,"color":"#9f9d8f","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/b4dd3c58392c","w":3024,"h":4032,"color":"#a09b8d","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/1891015e5220","w":3024,"h":4032,"color":"#9c9a8e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/7b797a545d01","w":3024,"h":4032,"color":"#b29890","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/7e536d352a9a","w":3024,"h":4032,"color":"#b4a194","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/cfc439a19433","w":3024,"h":4032,"color":"#b39a90","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/5d6c051171fe","w":3024,"h":4032,"color":"#b29b8f","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/fb5154422461","w":3024,"h":4032,"color":"#b19a8e","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/efc9560daabb","w":3024,"h":4032,"color":"#ac9f95","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/b3e94ef94f2e","w":3024,"h":4032,"color":"#ad9e91","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/11de7d6017f1","w":3024,"h":4032,"color":"#a29787","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/21363df8acbc","w":3024,"h":4032,"color":"#a99d84","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/af1ca61f6956","w":3024,"h":4032,"color":"#ac9f83","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/87a8a7e0d857","w":3024,"h":4032,"color":"#a99989","widths":[480,960,1600]},
+      {"id":"2026-04-03-pfc/218367f4c561","w":3024,"h":4032,"color":"#a8998a","widths":[480,960,1600]}
     ],
     "2026-04-11-polish-society": [
-      {
-        "id": "2026-04-11-polish-society/c89cce6c806c",
-        "w": 3024,
-        "h": 4032,
-        "color": "#aa9f93",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/b19be3e18f18",
-        "w": 4032,
-        "h": 3024,
-        "color": "#a0968c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/15b10bd4e817",
-        "w": 3024,
-        "h": 4032,
-        "color": "#c1b6a6",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/9d6c8eafe1cf",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a89d95",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/a66bb9e06739",
-        "w": 3024,
-        "h": 4032,
-        "color": "#c3a787",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/e10165c1bc24",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9c968f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-11-polish-society/7527500d0863",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9e9487",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-04-11-polish-society/c89cce6c806c","w":3024,"h":4032,"color":"#aa9f93","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/b19be3e18f18","w":4032,"h":3024,"color":"#a0968c","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/15b10bd4e817","w":3024,"h":4032,"color":"#c1b6a6","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/9d6c8eafe1cf","w":3024,"h":4032,"color":"#a89d95","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/a66bb9e06739","w":3024,"h":4032,"color":"#c3a787","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e10165c1bc24","w":3024,"h":4032,"color":"#9c968f","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/7527500d0863","w":3024,"h":4032,"color":"#9e9487","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/f77782cbf783","w":3024,"h":4032,"color":"#a9a195","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/b0eefc87a05e","w":3024,"h":4032,"color":"#a49a90","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d584e92892af","w":3024,"h":4032,"color":"#9f8f87","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/03fad3d777f1","w":3024,"h":4032,"color":"#aaa69c","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/efd5086fcab7","w":3024,"h":4032,"color":"#b2aca8","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/f44c438cf0aa","w":3024,"h":4032,"color":"#c1b09b","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/abebae3bb9e3","w":3024,"h":4032,"color":"#c0ab93","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/966005e03c3f","w":3024,"h":4032,"color":"#c3ab95","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e451db24a1e2","w":3024,"h":4032,"color":"#c0b39b","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/af4d0146e71a","w":3024,"h":4032,"color":"#b8afa6","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/ace7a33a15be","w":3024,"h":4032,"color":"#b9a796","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/52c5e1e87b9b","w":4032,"h":3024,"color":"#a4998e","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/9d591effc854","w":3024,"h":4032,"color":"#ab9d8b","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d3cf1a8e8db6","w":3024,"h":4032,"color":"#a89d8b","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/c2ce12678952","w":3024,"h":4032,"color":"#a99e90","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/b5d73c4765a5","w":3024,"h":4032,"color":"#a99b8a","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/2fe07b325736","w":3024,"h":4032,"color":"#ae9f8d","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d9b5a90afd82","w":3024,"h":4032,"color":"#b4a496","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e542a4390b4e","w":3024,"h":4032,"color":"#b5a28e","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/289c86b70212","w":3024,"h":4032,"color":"#c2b8a7","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/672e792c9b10","w":3024,"h":4032,"color":"#b7a693","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d55cb4718bd2","w":3024,"h":4032,"color":"#b5a18e","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/80a839bd6690","w":4032,"h":3024,"color":"#aa9f91","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/9fc41fc6c794","w":3024,"h":4032,"color":"#b7a996","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/9682c925b824","w":3024,"h":4032,"color":"#b6ac9c","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e8476cf8579c","w":3024,"h":4032,"color":"#b0a49b","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/690b304e901e","w":3024,"h":4032,"color":"#afa396","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/dc4d91834b39","w":3024,"h":4032,"color":"#b1a595","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/c0ee0653973e","w":3024,"h":4032,"color":"#b6ac98","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/7eeeb0989291","w":3024,"h":4032,"color":"#bfbeba","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/9855339f83fd","w":3024,"h":4032,"color":"#b2aea4","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d8824040891b","w":3024,"h":4032,"color":"#b8aa9d","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d86213a45482","w":3024,"h":4032,"color":"#9c9184","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d7f10ede2fcb","w":3024,"h":4032,"color":"#b4aea3","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/39e577ad1338","w":3024,"h":4032,"color":"#9f8e7d","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e839d6208bd6","w":3024,"h":4032,"color":"#d2a467","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/fab0f3a94c06","w":3024,"h":4032,"color":"#aaa095","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/d5f0d508e8a0","w":3024,"h":4032,"color":"#9d968f","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/c635ee6cdaa1","w":3024,"h":4032,"color":"#bbb5aa","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/47f073898e5b","w":3024,"h":4032,"color":"#bdb7a9","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/36a4336b4a24","w":3024,"h":4032,"color":"#bfb9ab","widths":[480,960,1600]},
+      {"id":"2026-04-11-polish-society/e0d5167e0b3f","w":3024,"h":4032,"color":"#b2ada2","widths":[480,960,1600]}
     ],
     "2026-04-30-french-francophone-society": [
-      {
-        "id": "2026-04-30-french-francophone-society/87da7c4136f9",
-        "w": 4284,
-        "h": 5712,
-        "color": "#a67f7d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/56ed165f0090",
-        "w": 3024,
-        "h": 4032,
-        "color": "#8d8980",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/399186fa3616",
-        "w": 4284,
-        "h": 5712,
-        "color": "#8e7b75",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/f0673e235b28",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a28b82",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/ce0a51831e00",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b39f86",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/78d9d165db80",
-        "w": 4284,
-        "h": 5712,
-        "color": "#91847b",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-04-30-french-francophone-society/1b0c5094e570",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a27d8a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-04-30-french-francophone-society/87da7c4136f9","w":4284,"h":5712,"color":"#a67f7d","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/56ed165f0090","w":3024,"h":4032,"color":"#8d8980","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/399186fa3616","w":4284,"h":5712,"color":"#8e7b75","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f0673e235b28","w":3024,"h":4032,"color":"#a28b82","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/ce0a51831e00","w":3024,"h":4032,"color":"#b39f86","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/78d9d165db80","w":4284,"h":5712,"color":"#91847b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/1b0c5094e570","w":3024,"h":4032,"color":"#a27d8a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/63c431f3066b","w":4284,"h":5712,"color":"#968c83","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/41219a1a5284","w":5712,"h":4284,"color":"#908a84","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/68c8644a86cd","w":4284,"h":5712,"color":"#948982","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/7d5f88e6c716","w":4284,"h":5712,"color":"#8f857e","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/2736d2d5b0ca","w":3024,"h":4032,"color":"#90867f","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f645df42577a","w":4284,"h":5712,"color":"#907e77","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/747846aec591","w":4284,"h":5712,"color":"#8e7c76","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/a4f75065b5e2","w":4284,"h":5712,"color":"#a28683","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/126dcf084b52","w":4284,"h":5712,"color":"#94827b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/b15072215786","w":4284,"h":5712,"color":"#93817a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f567e42f0d3d","w":4284,"h":5712,"color":"#94817a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/dd843da65aa3","w":4284,"h":5712,"color":"#90847a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/21c9e0a7872e","w":4284,"h":5712,"color":"#90847b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/ade9d8a9dcd3","w":4284,"h":5712,"color":"#998788","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/4cbb9fe54388","w":4284,"h":5712,"color":"#9b8788","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/aabf782f92dd","w":4284,"h":5712,"color":"#a4978d","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/524cca1aa787","w":4284,"h":5712,"color":"#a4978d","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/e1f54a86999d","w":4284,"h":5712,"color":"#8d8685","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/ccdb1a8516ca","w":3024,"h":4032,"color":"#9e9a92","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/62fa08aa8e16","w":3024,"h":4032,"color":"#a8a39a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/c19a88611472","w":3024,"h":4032,"color":"#b0a99f","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/1f863864c28b","w":3024,"h":4032,"color":"#afaaa3","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/4028cd6a76f3","w":3024,"h":4032,"color":"#b0a9a2","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/455835ba2efa","w":3024,"h":4032,"color":"#a8a5a0","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/0e14dbcb7a2b","w":3024,"h":4032,"color":"#9b9182","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/815c1470dd2a","w":3024,"h":4032,"color":"#aba39b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/658e10d2a777","w":3024,"h":4032,"color":"#a59f97","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/675ad6af31fd","w":3024,"h":4032,"color":"#aaa199","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/c9e7e5f9f093","w":3024,"h":4032,"color":"#a8a196","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/0712aa4a8b1a","w":3024,"h":4032,"color":"#9f958c","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/5a660e0063ff","w":3024,"h":4032,"color":"#9e948c","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/079d09f14ab6","w":3024,"h":4032,"color":"#9f948d","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/ca1a8c3dc6b2","w":3024,"h":4032,"color":"#a19f99","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/069d34a38dc1","w":3024,"h":4032,"color":"#a49d96","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/bf035d2fd500","w":3024,"h":4032,"color":"#a6a29e","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/786f66515d9f","w":3024,"h":4032,"color":"#a19280","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/6d816026ea68","w":4032,"h":3024,"color":"#a89186","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/3c1af1543eb4","w":3024,"h":4032,"color":"#b1a69e","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/edf89e0f72ff","w":3024,"h":4032,"color":"#b7b0a6","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/6004e34f5f11","w":3024,"h":4032,"color":"#938c85","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/9ee421dd1974","w":3024,"h":4032,"color":"#958e87","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/744b087ba5de","w":3024,"h":4032,"color":"#a79e98","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/71b0b60e1af4","w":3024,"h":4032,"color":"#aca59e","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/a1ac518c1063","w":3024,"h":4032,"color":"#a1968b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/07dab0df1290","w":3024,"h":4032,"color":"#9b9187","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f26ebf27d054","w":3024,"h":4032,"color":"#9c928b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/633d81411888","w":3024,"h":4032,"color":"#9b918a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/ae6de65b1fc6","w":3024,"h":4032,"color":"#a58283","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/c68fb5cc32cb","w":3024,"h":4032,"color":"#a68283","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/a59e40045177","w":3024,"h":4032,"color":"#a28987","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/8aefbb0a3e0c","w":3024,"h":4032,"color":"#a28988","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f0751a23ce58","w":3024,"h":4032,"color":"#b1a692","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/13ca4505ce41","w":3024,"h":4032,"color":"#a09585","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/93fe06c6d666","w":3024,"h":4032,"color":"#bdb39b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/e5c69fd47164","w":3024,"h":4032,"color":"#b5ada1","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/221c019eec1f","w":3024,"h":4032,"color":"#a09588","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/8b9c9adc7b49","w":3024,"h":4032,"color":"#a09488","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/f7772ab4bb43","w":3024,"h":4032,"color":"#a09588","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/1b90d0c6f71d","w":3024,"h":4032,"color":"#a1958b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/fd13dd73c1f2","w":3024,"h":4032,"color":"#9f938a","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/3aa65a08eb2d","w":3024,"h":4032,"color":"#9f8189","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/3228aa269a28","w":3024,"h":4032,"color":"#a58c87","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/0500b3827efd","w":3024,"h":4032,"color":"#a8907f","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/1f93cf316f79","w":3024,"h":4032,"color":"#a48780","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/0dda2d9746e1","w":3024,"h":4032,"color":"#a07e7b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/4399be97db1f","w":3024,"h":4032,"color":"#9e7d7b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/af3110f75ffa","w":3024,"h":4032,"color":"#9e7e7b","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/8798bc31f859","w":3024,"h":4032,"color":"#988a7d","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/31f1c3967a01","w":3024,"h":4032,"color":"#9b8c7e","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/1fd160838cd2","w":3024,"h":4032,"color":"#9c8b83","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/95797e16ad38","w":3024,"h":4032,"color":"#9d8b80","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/8bd6f5b2f896","w":3024,"h":4032,"color":"#9b8d82","widths":[480,960,1600]},
+      {"id":"2026-04-30-french-francophone-society/8a8b21a946f6","w":3024,"h":4032,"color":"#9a8c81","widths":[480,960,1600]}
     ],
     "2026-05-01-end-of-year-lava-cakes": [
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/b8d3f634c4e5",
-        "w": 3024,
-        "h": 4032,
-        "color": "#8f81a9",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/6c1716e20c55",
-        "w": 3024,
-        "h": 4032,
-        "color": "#aea399",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/be406d74f7a6",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ac9d91",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/b9f6ebb19407",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a18ca1",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/c5ac6e0d6758",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a38b9a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/9060d7803b76",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9d988f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-05-01-end-of-year-lava-cakes/dce203ae17c3",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a69992",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-05-01-end-of-year-lava-cakes/b8d3f634c4e5","w":3024,"h":4032,"color":"#8f81a9","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/6c1716e20c55","w":3024,"h":4032,"color":"#aea399","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/be406d74f7a6","w":3024,"h":4032,"color":"#ac9d91","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/b9f6ebb19407","w":3024,"h":4032,"color":"#a18ca1","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/c5ac6e0d6758","w":3024,"h":4032,"color":"#a38b9a","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/9060d7803b76","w":3024,"h":4032,"color":"#9d988f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/dce203ae17c3","w":3024,"h":4032,"color":"#a69992","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/b6be5cb7d0fc","w":3024,"h":4032,"color":"#9e938b","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/dc140bae1609","w":3024,"h":4032,"color":"#b3ada2","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/33451807ba3b","w":3024,"h":4032,"color":"#b1a69a","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/3b9e3dca5938","w":3024,"h":4032,"color":"#aba399","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/eebbf51f60c6","w":3024,"h":4032,"color":"#a59f97","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/36f4f2f616ce","w":3024,"h":4032,"color":"#b7aca3","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/7b03f383b34a","w":3024,"h":4032,"color":"#a89c8e","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/92d9ef787eab","w":3024,"h":4032,"color":"#aea59b","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/025e9e221905","w":3024,"h":4032,"color":"#aea69e","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/b39546df630c","w":3024,"h":4032,"color":"#aba69e","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/aa0e07236016","w":3024,"h":4032,"color":"#aaa098","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/a86c22cf4ae9","w":3024,"h":4032,"color":"#b2ab9e","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/fe5ee68f3a9c","w":3024,"h":4032,"color":"#9d978f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/4e150332f89e","w":3024,"h":4032,"color":"#95868f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/6e08e9814b64","w":3024,"h":4032,"color":"#8f7d9f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/2c8ef4b16efc","w":3024,"h":4032,"color":"#95849c","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/90bbb23f1584","w":3024,"h":4032,"color":"#a09090","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/42d012083261","w":3024,"h":4032,"color":"#a9989d","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/3572d35d93f8","w":3024,"h":4032,"color":"#a9928f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/5e32feadc4f7","w":3024,"h":4032,"color":"#a6949a","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/3cc4a703d9b9","w":3024,"h":4032,"color":"#a79992","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/65a98b59ed0b","w":3024,"h":4032,"color":"#a79c93","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/1fc9da1f645f","w":3024,"h":4032,"color":"#a99e95","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/b2d0a1d6dba1","w":3024,"h":4032,"color":"#b7a1a1","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/2dc482cf817a","w":3024,"h":4032,"color":"#9585a1","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/856726aaa0c8","w":3024,"h":4032,"color":"#a49298","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/fd40b926e738","w":3024,"h":4032,"color":"#aa8c91","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/2d3bd3b5e028","w":3024,"h":4032,"color":"#ab8c8b","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/3e87f56ecbf4","w":3024,"h":4032,"color":"#9a8f8f","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/5cb8faeb7a4e","w":3024,"h":4032,"color":"#998e8c","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/f68e21e6c7cc","w":3024,"h":4032,"color":"#8e7ca0","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/96bb4643da6f","w":3024,"h":4032,"color":"#8e7ca1","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/6941699f68e7","w":3024,"h":4032,"color":"#a89c96","widths":[480,960,1600]},
+      {"id":"2026-05-01-end-of-year-lava-cakes/28573c11f92e","w":3024,"h":4032,"color":"#a89b95","widths":[480,960,1600]}
     ],
     "2026-09-16-pumpkin-muffins": [
-      {
-        "id": "2026-09-16-pumpkin-muffins/d3e91cc1178c",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b4a38e",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-09-16-pumpkin-muffins/6403d23211b6",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ad9b80",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-09-16-pumpkin-muffins/dee39ceb86e1",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a9988a",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-09-16-pumpkin-muffins/d8ed9f057708",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b2a69d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-09-16-pumpkin-muffins/9ab20dfe96fa",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b2a595",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-09-16-pumpkin-muffins/d193cb613bb3",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ada08d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-09-16-pumpkin-muffins/d3e91cc1178c","w":3024,"h":4032,"color":"#b4a38e","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/6403d23211b6","w":3024,"h":4032,"color":"#ad9b80","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/dee39ceb86e1","w":3024,"h":4032,"color":"#a9988a","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/d8ed9f057708","w":3024,"h":4032,"color":"#b2a69d","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/9ab20dfe96fa","w":3024,"h":4032,"color":"#b2a595","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/d193cb613bb3","w":3024,"h":4032,"color":"#ada08d","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/dc609085b603","w":3024,"h":4032,"color":"#bfbcbb","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/fec7307847af","w":4032,"h":3024,"color":"#b4a79a","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/7b105a20bb5d","w":3024,"h":4032,"color":"#b5a99f","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/0911bdadea4f","w":3024,"h":4032,"color":"#aa9f94","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/90429ba24a26","w":3024,"h":4032,"color":"#b3a698","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/719a187ec83d","w":3024,"h":4032,"color":"#b39f87","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/e3750a9ee921","w":3024,"h":4032,"color":"#ada091","widths":[480,960,1600]},
+      {"id":"2026-09-16-pumpkin-muffins/db9222bc9f41","w":3024,"h":4032,"color":"#ab9e8e","widths":[480,960,1600]}
     ],
     "2026-10-03-snap": [
-      {
-        "id": "2026-10-03-snap/6e18f6fab4f2",
-        "w": 3024,
-        "h": 4032,
-        "color": "#bfae93",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/5df059cb983f",
-        "w": 3024,
-        "h": 4032,
-        "color": "#a49e93",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/c5452dc5b451",
-        "w": 3024,
-        "h": 4032,
-        "color": "#8c877c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/42023da04ec4",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b8b3a8",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/9359ad7960c6",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ae9d89",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/1d549d02b12b",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b7a897",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-03-snap/3f1557ea1a5a",
-        "w": 3024,
-        "h": 4032,
-        "color": "#998c80",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-10-03-snap/6e18f6fab4f2","w":3024,"h":4032,"color":"#bfae93","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/5df059cb983f","w":3024,"h":4032,"color":"#a49e93","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/c5452dc5b451","w":3024,"h":4032,"color":"#8c877c","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/42023da04ec4","w":3024,"h":4032,"color":"#b8b3a8","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/9359ad7960c6","w":3024,"h":4032,"color":"#ae9d89","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/1d549d02b12b","w":3024,"h":4032,"color":"#b7a897","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/3f1557ea1a5a","w":3024,"h":4032,"color":"#998c80","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/5ca079452cb2","w":3024,"h":4032,"color":"#b1a596","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/daffc3f58976","w":3024,"h":4032,"color":"#af997f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/08007e54b451","w":3024,"h":4032,"color":"#9e9790","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/cbef0781243d","w":3024,"h":4032,"color":"#9e958e","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/742fc5ec0a29","w":3024,"h":4032,"color":"#b5b3ae","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/e28c4f378b02","w":3024,"h":4032,"color":"#a69d97","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/421a3aa10228","w":3024,"h":4032,"color":"#b0a08e","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/19c4ed7289aa","w":3024,"h":4032,"color":"#b0aea6","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/87900e2e6e57","w":3024,"h":4032,"color":"#b3afa8","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/7c14e8098ea3","w":3024,"h":4032,"color":"#afaca9","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/122dbde0196c","w":3024,"h":4032,"color":"#b3a08c","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/295deee0019d","w":3024,"h":4032,"color":"#a9a6a0","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/ec5b360624bb","w":3024,"h":4032,"color":"#b4b3b1","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/61f0d06f1882","w":3024,"h":4032,"color":"#8f897e","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/b5bbe02601d2","w":3024,"h":4032,"color":"#8f897f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/8763645aa905","w":3024,"h":4032,"color":"#8f8a7f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/0807fa86c580","w":3024,"h":4032,"color":"#baae9d","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/28e94e6b4884","w":3024,"h":4032,"color":"#b6a590","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/4a326a709069","w":3024,"h":4032,"color":"#b1a48f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/b2681059c2bb","w":3024,"h":4032,"color":"#b5b0a6","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/088073723616","w":3024,"h":4032,"color":"#b4afa4","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/285ee96ae444","w":3024,"h":4032,"color":"#c1a681","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/8b5e5e4cac36","w":3024,"h":4032,"color":"#b2a798","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/5cf3f752d124","w":3024,"h":4032,"color":"#ac9e8f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/d3185987474f","w":3024,"h":4032,"color":"#ac9e90","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/a9d59acaa7db","w":3024,"h":4032,"color":"#b9ab99","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/ab6b5facb01e","w":3024,"h":4032,"color":"#ad9d88","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/075249835696","w":3024,"h":4032,"color":"#b6b0a5","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/db8d2cc36012","w":3024,"h":4032,"color":"#9f958a","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/fe9a311a3e8b","w":3024,"h":4032,"color":"#a0968b","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/14d3001b046f","w":3024,"h":4032,"color":"#a59c8f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/3191ffa8748b","w":3024,"h":4032,"color":"#a49c8f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/41de7dd73d19","w":3024,"h":4032,"color":"#a29a8e","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/569d1fb70d81","w":3024,"h":4032,"color":"#b9ada0","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/79fe64034e60","w":3024,"h":4032,"color":"#ada59c","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/4415037e9dd3","w":3024,"h":4032,"color":"#978a7e","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/baf19869ec8b","w":3024,"h":4032,"color":"#978b7f","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/70e97b3e1cff","w":3024,"h":4032,"color":"#bdab98","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/1fe687905a02","w":3024,"h":4032,"color":"#968d81","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/7f5bfec4ae3e","w":3024,"h":4032,"color":"#968d81","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/552725848ba1","w":3024,"h":4032,"color":"#978e81","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/bddeb5018bea","w":3024,"h":4032,"color":"#c0b1a3","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/3a44b0d3d8ea","w":3024,"h":4032,"color":"#aa9f93","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/08f8b6a1ab2b","w":3024,"h":4032,"color":"#b6a995","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/697510a8403b","w":3024,"h":4032,"color":"#b09f8c","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/ce20b2a6f521","w":3024,"h":4032,"color":"#b1a08c","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/c78966d07c0e","w":3024,"h":4032,"color":"#9a8f80","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/5931ddff33c4","w":3024,"h":4032,"color":"#978e80","widths":[480,960,1600]},
+      {"id":"2026-10-03-snap/0aaba522e044","w":3024,"h":4032,"color":"#aea196","widths":[480,960,1600]}
     ],
     "2026-10-29-sase": [
-      {
-        "id": "2026-10-29-sase/50630f19191f",
-        "w": 3024,
-        "h": 4032,
-        "color": "#bab6ad",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-29-sase/1366f91861b4",
-        "w": 3425,
-        "h": 4567,
-        "color": "#b49d93",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-29-sase/842cafc5834e",
-        "w": 3024,
-        "h": 4032,
-        "color": "#9c948d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-29-sase/58851a71a901",
-        "w": 3024,
-        "h": 4032,
-        "color": "#ac9f8f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-29-sase/e3e7adf6e905",
-        "w": 3024,
-        "h": 4032,
-        "color": "#af957d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-10-29-sase/af5641cb5727",
-        "w": 3024,
-        "h": 4032,
-        "color": "#bab9b2",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-10-29-sase/50630f19191f","w":3024,"h":4032,"color":"#bab6ad","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/1366f91861b4","w":3425,"h":4567,"color":"#b49d93","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/842cafc5834e","w":3024,"h":4032,"color":"#9c948d","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/58851a71a901","w":3024,"h":4032,"color":"#ac9f8f","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/e3e7adf6e905","w":3024,"h":4032,"color":"#af957d","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/af5641cb5727","w":3024,"h":4032,"color":"#bab9b2","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/6439319dd690","w":4284,"h":5712,"color":"#ac9583","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/3df2a5a5fde1","w":3024,"h":4032,"color":"#a48b78","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/3166854aa822","w":4284,"h":5712,"color":"#978982","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/4e19ce1d88c9","w":4284,"h":5712,"color":"#a39a94","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/b9fb15fb6f93","w":4284,"h":5712,"color":"#aa9c8b","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/c337c479f42f","w":3024,"h":4032,"color":"#b09d87","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/ff686b5573c3","w":3024,"h":4032,"color":"#bb9e8a","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/8d36da3b9488","w":3024,"h":4032,"color":"#bb9e87","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/c7b60aba6afe","w":3024,"h":4032,"color":"#bd9e84","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/e2d6e3f7a1ba","w":3024,"h":4032,"color":"#b59883","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/a4ba4685355a","w":3024,"h":4032,"color":"#bab7ae","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/ce23a448c289","w":3024,"h":4032,"color":"#bebbb4","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/cb8a60e21746","w":3024,"h":4032,"color":"#aa9780","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/624bb67ff0d4","w":3024,"h":4032,"color":"#ac9981","widths":[480,960,1600]},
+      {"id":"2026-10-29-sase/31dae3e0c1e9","w":3024,"h":4032,"color":"#bab7b0","widths":[480,960,1600]}
     ],
     "2026-11-05-cla": [
-      {
-        "id": "2026-11-05-cla/74048971671b",
-        "w": 3024,
-        "h": 4032,
-        "color": "#c1af9e",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/65ae9df82426",
-        "w": 2777,
-        "h": 2777,
-        "color": "#938a8c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/289328e09a84",
-        "w": 3024,
-        "h": 3024,
-        "color": "#93898c",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/cb222246ebcc",
-        "w": 3255,
-        "h": 3255,
-        "color": "#ceab86",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/0109b88b89cf",
-        "w": 3024,
-        "h": 4032,
-        "color": "#d6bca1",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/8080d5cfc9b7",
-        "w": 3024,
-        "h": 4032,
-        "color": "#b3a696",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-05-cla/050d79abbf1b",
-        "w": 4994,
-        "h": 3745,
-        "color": "#d3b8a0",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-11-05-cla/74048971671b","w":3024,"h":4032,"color":"#c1af9e","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/65ae9df82426","w":2777,"h":2777,"color":"#938a8c","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/289328e09a84","w":3024,"h":3024,"color":"#93898c","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/cb222246ebcc","w":3255,"h":3255,"color":"#ceab86","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/0109b88b89cf","w":3024,"h":4032,"color":"#d6bca1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/8080d5cfc9b7","w":3024,"h":4032,"color":"#b3a696","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/050d79abbf1b","w":4994,"h":3745,"color":"#d3b8a0","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/65ede88dfb99","w":4284,"h":5712,"color":"#b1aba4","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/5241401bdfac","w":4284,"h":5712,"color":"#b5b0aa","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/0cb476d1cb17","w":4284,"h":5712,"color":"#b4afa7","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/26d6b6de5827","w":4283,"h":4283,"color":"#ccbdac","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/3f1df7c5facb","w":4284,"h":5712,"color":"#9c9892","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/c27848da3a8f","w":2282,"h":2282,"color":"#c9b8a1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/6db542d677dd","w":3023,"h":3023,"color":"#c7b7a4","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/0d7a7a13f3c0","w":3024,"h":4032,"color":"#cbb299","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/5e65701c61db","w":4049,"h":4049,"color":"#c6b8a7","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/e47ba6e1f1d3","w":4284,"h":5712,"color":"#beb6ac","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/73ad00f20d7e","w":4284,"h":4284,"color":"#85837d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/c116bb3f9492","w":4284,"h":5712,"color":"#b59677","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/ab913ec1fb36","w":4181,"h":4181,"color":"#cdb39d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/1da20738ac2e","w":3024,"h":3024,"color":"#96948b","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/2347c2e7d6a0","w":4284,"h":4284,"color":"#868076","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/2a7755ef7be2","w":5712,"h":3213,"color":"#97928c","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/b19bcb6f8208","w":5712,"h":4284,"color":"#98918d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/d88ac2216574","w":4284,"h":5712,"color":"#97918b","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/56e30af03d03","w":1533,"h":2044,"color":"#a4988b","widths":[480,960,1533]},
+      {"id":"2026-11-05-cla/a4df9294b671","w":4284,"h":5712,"color":"#a09992","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/5e935674f1a8","w":4284,"h":5712,"color":"#99928c","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/9771c46807e4","w":4032,"h":3024,"color":"#b5ab9d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/370c3444f928","w":5712,"h":4284,"color":"#b5b0a7","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/7b2c307a4e28","w":3024,"h":4032,"color":"#beb4a3","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/6e0efa95b19b","w":3024,"h":4032,"color":"#bcb3a6","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/19ae5a1ec389","w":4284,"h":5712,"color":"#bbb0a2","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/2660198243b1","w":3024,"h":4032,"color":"#c8b9a2","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/02f320936e0c","w":4284,"h":5712,"color":"#beb3a3","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/79b4d0c4d09a","w":4058,"h":4058,"color":"#cec4b3","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/20daf4c95941","w":4284,"h":5712,"color":"#c2b9ab","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/c3f24cd3aa04","w":4284,"h":5712,"color":"#a49b8f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/45a0fe8be98c","w":3024,"h":4032,"color":"#bfaf9b","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/e8563b0775bb","w":3024,"h":4032,"color":"#c2ac94","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/3e355cdb435d","w":3024,"h":4032,"color":"#bfb2a2","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/a7ed6fe89e24","w":3024,"h":4032,"color":"#a9988b","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/c2e78d0299f1","w":3024,"h":4032,"color":"#aa998c","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/55e137557482","w":3024,"h":4032,"color":"#c3ae9f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/bf5d028e9ac0","w":4284,"h":5712,"color":"#c7b6a1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/bc8542dd188f","w":4273,"h":5697,"color":"#ccb7a1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/280daec10c29","w":4284,"h":5712,"color":"#c9ad8f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/2f20c7cae838","w":3024,"h":4032,"color":"#c7b093","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/ab113d32eb9b","w":3024,"h":4032,"color":"#d1bca2","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/94149e389c06","w":3024,"h":4032,"color":"#cab091","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/b2a7054c7e49","w":1980,"h":1980,"color":"#d3be9f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/556a2e2d22e1","w":4284,"h":5712,"color":"#b2a99d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/72cd753839e7","w":3024,"h":4032,"color":"#b9b1a3","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/abbaac661ccb","w":3024,"h":4032,"color":"#c1b49d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/ef1f70325c33","w":3024,"h":4032,"color":"#bab19f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/603363bfe308","w":4032,"h":3024,"color":"#c9b7a0","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/98beb61ba471","w":3024,"h":4032,"color":"#b4aca1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/cbb4f9b3e468","w":3024,"h":4032,"color":"#ada091","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/662320fefe93","w":3024,"h":4032,"color":"#bab0a6","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/fa0f995b1c09","w":3024,"h":4032,"color":"#b0aca6","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/e8ba1c0133d1","w":3024,"h":4032,"color":"#bba395","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/48173af7e7d4","w":3024,"h":4032,"color":"#b5b2ab","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/3e3d59b11872","w":3024,"h":4032,"color":"#b8aea0","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/4c9c6aed8b35","w":3024,"h":4032,"color":"#b3a596","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/07ffbeb34e16","w":3024,"h":4032,"color":"#b3b0a9","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/5247af02a2a3","w":3024,"h":4032,"color":"#bab5ad","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/a0f9b6b07396","w":3024,"h":4032,"color":"#b9aea1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/445928e82b44","w":3024,"h":4032,"color":"#b6ad9f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/d481a762adbe","w":3024,"h":4032,"color":"#baafa1","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/0a620ff00f64","w":3024,"h":4032,"color":"#908981","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/6730337a528f","w":3024,"h":4032,"color":"#908880","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/fc2bbbdb2009","w":3024,"h":4032,"color":"#8f8881","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/32be78c125b8","w":3024,"h":4032,"color":"#aca49f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/bf78e1aede97","w":3024,"h":4032,"color":"#ada5a0","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/dddc8f9f4638","w":3024,"h":4032,"color":"#b0a9a2","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/d773b20e952a","w":3024,"h":4032,"color":"#b4aca4","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/58e4c642faf1","w":3024,"h":4032,"color":"#bcaf9d","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/65d9af43a4a8","w":3024,"h":4032,"color":"#9c897f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/41c5a9ff1890","w":3024,"h":4032,"color":"#9c8a7f","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/24d46e266da7","w":3024,"h":4032,"color":"#a69c92","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/aa37df246d97","w":3024,"h":4032,"color":"#a69c92","widths":[480,960,1600]},
+      {"id":"2026-11-05-cla/81351d5991d7","w":3024,"h":4032,"color":"#bcb3a4","widths":[480,960,1600]}
     ],
     "2026-11-18-mini-bundt-cakes": [
-      {
-        "id": "2026-11-18-mini-bundt-cakes/ee1ac18208a1",
-        "w": 4284,
-        "h": 5712,
-        "color": "#afa199",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/379061254643",
-        "w": 4284,
-        "h": 5712,
-        "color": "#a7988f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/87511f5917b3",
-        "w": 4284,
-        "h": 5712,
-        "color": "#9b938f",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/875956846175",
-        "w": 4284,
-        "h": 5712,
-        "color": "#a1988d",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/3054d2b913b5",
-        "w": 4284,
-        "h": 5712,
-        "color": "#978d87",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/7836518847ec",
-        "w": 4284,
-        "h": 5712,
-        "color": "#9f9389",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/d07eda065722",
-        "w": 4284,
-        "h": 5712,
-        "color": "#988e87",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      },
-      {
-        "id": "2026-11-18-mini-bundt-cakes/330d5316d5aa",
-        "w": 3024,
-        "h": 4032,
-        "color": "#938f87",
-        "widths": [
-          480,
-          960,
-          1600
-        ]
-      }
+      {"id":"2026-11-18-mini-bundt-cakes/ee1ac18208a1","w":4284,"h":5712,"color":"#afa199","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/379061254643","w":4284,"h":5712,"color":"#a7988f","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/87511f5917b3","w":4284,"h":5712,"color":"#9b938f","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/875956846175","w":4284,"h":5712,"color":"#a1988d","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/3054d2b913b5","w":4284,"h":5712,"color":"#978d87","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/7836518847ec","w":4284,"h":5712,"color":"#9f9389","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/d07eda065722","w":4284,"h":5712,"color":"#988e87","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/330d5316d5aa","w":3024,"h":4032,"color":"#938f87","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/044fe9cf5926","w":4284,"h":5712,"color":"#998a82","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/867bdf7becb3","w":4284,"h":5712,"color":"#958a86","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/a54332adbed0","w":4284,"h":5712,"color":"#aca9a2","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/62aa0199ecdc","w":4284,"h":5712,"color":"#989189","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/5b6a582ce6aa","w":4284,"h":5712,"color":"#ac9d90","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/b43dd38d6475","w":4284,"h":5712,"color":"#998e84","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/3c6a31c12da1","w":4284,"h":5712,"color":"#9e948e","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/8f07e090b9ea","w":4284,"h":5712,"color":"#a79a94","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/6288179079f9","w":4284,"h":5712,"color":"#9b918a","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/8438edddfa9f","w":4284,"h":5712,"color":"#a79594","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/1dd15d615775","w":4284,"h":5712,"color":"#a89695","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/beb04235558c","w":3024,"h":4032,"color":"#aca59d","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/7b4921c21fdd","w":3024,"h":4032,"color":"#94928d","widths":[480,960,1600]},
+      {"id":"2026-11-18-mini-bundt-cakes/39d4ebfb826d","w":3024,"h":4032,"color":"#97928e","widths":[480,960,1600]}
     ]
   },
   "loader": [
-    {
-      "src": "/media/loader/d909d81ea610-240.webp",
-      "color": "#b8b470"
-    },
-    {
-      "src": "/media/loader/1db3ff2a179b-240.webp",
-      "color": "#b4a38f"
-    },
-    {
-      "src": "/media/loader/d6b83a5aa2c4-240.webp",
-      "color": "#bfaf9b"
-    },
-    {
-      "src": "/media/loader/9b1c1f6d37c5-240.webp",
-      "color": "#b6a996"
-    },
-    {
-      "src": "/media/loader/87da7c4136f9-240.webp",
-      "color": "#a67f7d"
-    },
-    {
-      "src": "/media/loader/87dca9c0a272-240.webp",
-      "color": "#b4a89d"
-    },
-    {
-      "src": "/media/loader/49fa8b119b21-240.webp",
-      "color": "#aaa099"
-    },
-    {
-      "src": "/media/loader/9544c70e1795-240.webp",
-      "color": "#b2af72"
-    },
-    {
-      "src": "/media/loader/50630f19191f-240.webp",
-      "color": "#bab6ad"
-    },
-    {
-      "src": "/media/loader/9d89a9007d35-240.webp",
-      "color": "#a89c81"
-    },
-    {
-      "src": "/media/loader/e379cbf37025-240.webp",
-      "color": "#ab9c80"
-    },
-    {
-      "src": "/media/loader/a66bb9e06739-240.webp",
-      "color": "#c3a787"
-    },
-    {
-      "src": "/media/loader/c89cce6c806c-240.webp",
-      "color": "#aa9f93"
-    },
-    {
-      "src": "/media/loader/1b0c5094e570-240.webp",
-      "color": "#a27d8a"
-    },
-    {
-      "src": "/media/loader/b8d3f634c4e5-240.webp",
-      "color": "#8f81a9"
-    },
-    {
-      "src": "/media/loader/b9f6ebb19407-240.webp",
-      "color": "#a18ca1"
-    },
-    {
-      "src": "/media/loader/74048971671b-240.webp",
-      "color": "#c1af9e"
-    },
-    {
-      "src": "/media/loader/1d549d02b12b-240.webp",
-      "color": "#b7a897"
-    },
-    {
-      "src": "/media/loader/b0db4fb13872-240.webp",
-      "color": "#a89d8e"
-    },
-    {
-      "src": "/media/loader/0109b88b89cf-240.webp",
-      "color": "#d6bca1"
-    },
-    {
-      "src": "/media/loader/a7cb6fb3f9ea-240.webp",
-      "color": "#a69987"
-    },
-    {
-      "src": "/media/loader/d54575a95b8c-240.webp",
-      "color": "#aba698"
-    },
-    {
-      "src": "/media/loader/d3e91cc1178c-240.webp",
-      "color": "#b4a38e"
-    },
-    {
-      "src": "/media/loader/a33c24f17782-240.webp",
-      "color": "#c8b18b"
-    },
-    {
-      "src": "/media/loader/6e18f6fab4f2-240.webp",
-      "color": "#bfae93"
-    },
-    {
-      "src": "/media/loader/6c44406cdf8e-240.webp",
-      "color": "#a69f92"
-    }
+      {"src":"/media/loader/d909d81ea610-240.webp","color":"#b8b470"},
+      {"src":"/media/loader/1db3ff2a179b-240.webp","color":"#b4a38f"},
+      {"src":"/media/loader/d6b83a5aa2c4-240.webp","color":"#bfaf9b"},
+      {"src":"/media/loader/9b1c1f6d37c5-240.webp","color":"#b6a996"},
+      {"src":"/media/loader/87da7c4136f9-240.webp","color":"#a67f7d"},
+      {"src":"/media/loader/87dca9c0a272-240.webp","color":"#b4a89d"},
+      {"src":"/media/loader/49fa8b119b21-240.webp","color":"#aaa099"},
+      {"src":"/media/loader/9544c70e1795-240.webp","color":"#b2af72"},
+      {"src":"/media/loader/50630f19191f-240.webp","color":"#bab6ad"},
+      {"src":"/media/loader/9d89a9007d35-240.webp","color":"#a89c81"},
+      {"src":"/media/loader/e379cbf37025-240.webp","color":"#ab9c80"},
+      {"src":"/media/loader/a66bb9e06739-240.webp","color":"#c3a787"},
+      {"src":"/media/loader/c89cce6c806c-240.webp","color":"#aa9f93"},
+      {"src":"/media/loader/1b0c5094e570-240.webp","color":"#a27d8a"},
+      {"src":"/media/loader/b8d3f634c4e5-240.webp","color":"#8f81a9"},
+      {"src":"/media/loader/b9f6ebb19407-240.webp","color":"#a18ca1"},
+      {"src":"/media/loader/74048971671b-240.webp","color":"#c1af9e"},
+      {"src":"/media/loader/1d549d02b12b-240.webp","color":"#b7a897"},
+      {"src":"/media/loader/b0db4fb13872-240.webp","color":"#a89d8e"},
+      {"src":"/media/loader/0109b88b89cf-240.webp","color":"#d6bca1"},
+      {"src":"/media/loader/a7cb6fb3f9ea-240.webp","color":"#a69987"},
+      {"src":"/media/loader/d54575a95b8c-240.webp","color":"#aba698"},
+      {"src":"/media/loader/d3e91cc1178c-240.webp","color":"#b4a38e"},
+      {"src":"/media/loader/a33c24f17782-240.webp","color":"#c8b18b"},
+      {"src":"/media/loader/6e18f6fab4f2-240.webp","color":"#bfae93"},
+      {"src":"/media/loader/6c44406cdf8e-240.webp","color":"#a69f92"}
   ],
   "videos": [
-    {
-      "event": "2026-04-30-french-francophone-society",
-      "label": "Piping tartelettes",
-      "src": "/media/videos/b61994f7f125-540.mp4",
-      "poster": "/media/videos/b61994f7f125-540.webp",
-      "w": 540,
-      "h": 960
-    },
-    {
-      "event": "2026-05-01-end-of-year-lava-cakes",
-      "label": "Lava cake batter",
-      "src": "/media/videos/744a1f823cdc-540.mp4",
-      "poster": "/media/videos/744a1f823cdc-540.webp",
-      "w": 540,
-      "h": 960
-    },
-    {
-      "event": "2026-10-29-sase",
-      "label": "Wrapping mooncakes",
-      "src": "/media/videos/f5b889d3546d-540.mp4",
-      "poster": "/media/videos/f5b889d3546d-540.webp",
-      "w": 540,
-      "h": 960
-    },
-    {
-      "event": "2026-04-03-pfc",
-      "label": "Bibingka banana leaves",
-      "src": "/media/videos/cdd3a998d1e3-540.mp4",
-      "poster": "/media/videos/cdd3a998d1e3-540.webp",
-      "w": 540,
-      "h": 960
-    },
-    {
-      "event": "2026-11-05-cla",
-      "label": "Black sesame showcase",
-      "src": "/media/videos/43015eaed96c-540.mp4",
-      "poster": "/media/videos/43015eaed96c-540.webp",
-      "w": 540,
-      "h": 960
-    },
-    {
-      "event": "2026-10-03-snap",
-      "label": "Coconut coverings",
-      "src": "/media/videos/4e403b49976d-540.mp4",
-      "poster": "/media/videos/4e403b49976d-540.webp",
-      "w": 540,
-      "h": 960
-    }
+      {"event":"2026-04-30-french-francophone-society","label":"Piping tartelettes","src":"/media/videos/b61994f7f125-540.mp4","poster":"/media/videos/b61994f7f125-540.webp","w":540,"h":960},
+      {"event":"2026-05-01-end-of-year-lava-cakes","label":"Lava cake batter","src":"/media/videos/744a1f823cdc-540.mp4","poster":"/media/videos/744a1f823cdc-540.webp","w":540,"h":960},
+      {"event":"2026-10-29-sase","label":"Wrapping mooncakes","src":"/media/videos/f5b889d3546d-540.mp4","poster":"/media/videos/f5b889d3546d-540.webp","w":540,"h":960},
+      {"event":"2026-04-03-pfc","label":"Bibingka banana leaves","src":"/media/videos/cdd3a998d1e3-540.mp4","poster":"/media/videos/cdd3a998d1e3-540.webp","w":540,"h":960},
+      {"event":"2026-11-05-cla","label":"Black sesame showcase","src":"/media/videos/43015eaed96c-540.mp4","poster":"/media/videos/43015eaed96c-540.webp","w":540,"h":960},
+      {"event":"2026-10-03-snap","label":"Coconut coverings","src":"/media/videos/4e403b49976d-540.mp4","poster":"/media/videos/4e403b49976d-540.webp","w":540,"h":960}
   ]
 }
