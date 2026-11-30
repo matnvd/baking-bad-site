@@ -1,6 +1,6 @@
 ---
-// One shared <dialog> for every event's photos. Any element with
-// data-gallery="<event id>" opens it. Arrow keys / buttons to move,
+// One shared <dialog> for enlarging photos. Any element with
+// data-gallery="<event id>" opens it, at photo data-index (default 0). Arrow keys / buttons to move,
 // Esc or the close button to exit; focus returns to the card.
 import type { EventView } from '../lib/events';
 import { photosFor, galleryItem } from '../lib/photos';
@@ -73,7 +73,7 @@ const galleries = Object.fromEntries(
       const g = data[btn.dataset.gallery!];
       if (!g) return;
       gallery = g;
-      index = 0;
+      index = Number(btn.dataset.index) || 0;
       opener = btn;
       title.textContent = g.title;
       render();

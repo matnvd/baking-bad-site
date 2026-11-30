@@ -15,6 +15,10 @@ export interface EventView {
   displayTitle: string;
   bake?: string;
   blurb?: string;
+  /** link to the full photo album */
+  album?: string;
+  /** "Collab" | "Bake night" | "Special" (shown on the night's page) */
+  kindLabel: string;
   location?: string;
   date: string;
   time?: string;
@@ -72,6 +76,8 @@ export function toView(entry: EventEntry): EventView {
     displayTitle: d.kind === 'collab' && d.partner ? `BB × ${d.partnerShort ?? d.partner}` : d.title,
     bake: d.bake,
     blurb: d.blurb,
+    album: d.album,
+    kindLabel: { 'bake-night': 'Bake night', collab: 'Collab', special: 'Special' }[d.kind],
     location: d.location,
     date: d.date,
     time: d.time,

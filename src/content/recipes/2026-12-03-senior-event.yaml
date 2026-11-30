@@ -1,0 +1,43 @@
+recipes:
+  - title: Banana pecan cupcakes with salted caramel frosting
+    intro: Made for our seniors, including the founding members of Baking Bad.
+    makes: 9 cupcakes
+    prep: 35 min
+    bake: 18–20 min at 350°F
+    source: Desserts on a Dime and Sally's Baking
+    ingredients:
+      - group: Cupcakes
+        items:
+          - 1 cup all-purpose flour
+          - ½ tsp baking soda
+          - ¼ tsp baking powder
+          - ½ tsp salt
+          - ½ tsp ground cinnamon
+          - 4 tbsp unsalted butter, room temperature
+          - ¼ cup granulated sugar
+          - ¼ cup light brown sugar
+          - ¼ cup buttermilk, room temperature
+          - 2 tbsp sour cream, room temperature
+          - 1½ tsp vanilla extract
+          - 1 large egg, room temperature
+          - 2 medium ripe bananas, mashed
+          - 1 cup pecan halves, plain or toasted in butter
+      - group: Frosting
+        items:
+          - 2 tbsp unsalted butter, room temperature
+          - 4 oz full-fat cream cheese, room temperature
+          - ¼ cup salted caramel sauce, plus extra to drizzle
+          - 1½ cups powdered sugar
+          - ½ tsp vanilla extract
+    steps:
+      - group: Cupcakes
+        items:
+          - Heat the oven to 350°F and line the pan.
+          - Cream the butter and sugars about 5 minutes. Mix in the egg, sour cream and vanilla, then the bananas.
+          - Add the dry ingredients and mix until just incorporated. Slowly pour in the buttermilk.
+          - Fold in ¾ cup pecans and save the rest for the tops. Fill the liners ⅔ full.
+          - Bake 18–20 minutes. Take out of the pan after 2 minutes and cool 20 minutes.
+      - group: Frosting
+        items:
+          - Beat the cream cheese and butter until fluffy. Mix in the caramel and vanilla, then the powdered sugar a little at a time.
+          - Pipe, then top with pecans and caramel.

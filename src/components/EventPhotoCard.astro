@@ -1,5 +1,5 @@
 ---
-// A past event with its cover photo. Opens the photo viewer.
+// A past event with its cover photo. Links to that night in the gallery.
 import Photo from './Photo.astro';
 import type { EventView } from '../lib/events';
 import { photosFor } from '../lib/photos';
@@ -15,7 +15,7 @@ const fullName = e.kind === 'collab' && e.partnerShort ? e.partner : undefined;
 ---
 
 <li class="tile">
-  <button type="button" class="open" data-gallery={e.id} disabled={!photos.length}>
+  <a class="open" href={`/gallery/${e.id}/`}>
     {cover ? <Photo photo={cover} alt="" class="cover" sizes="(min-width: 1100px) 340px, (min-width: 640px) 31vw, 72vw" /> : <span class="cover empty" />}
     <span class="text">
       <span class="h">{e.displayTitle}</span>
@@ -24,9 +24,9 @@ const fullName = e.kind === 'collab' && e.partnerShort ? e.partner : undefined;
         {e.bake && <> · {e.bake}</>}
       </span>
       {fullName && <span class="org">{fullName}</span>}
-      {photos.length > 0 && <span class="sr-only">, view {photos.length} photos</span>}
+      <span class="sr-only">, photos and recipe</span>
     </span>
-  </button>
+  </a>
 </li>
 
 <style>
@@ -45,13 +45,10 @@ const fullName = e.kind === 'collab' && e.partnerShort ? e.partner : undefined;
     overflow: hidden;
     font: inherit;
     color: inherit;
-    text-align: left;
-    cursor: zoom-in;
+    text-decoration: none;
     transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
   }
   .open:hover { transform: translateY(-4px); box-shadow: 0 16px 34px -14px rgb(168 116 72 / 0.5); }
-  .open:disabled { cursor: default; }
-  .open:disabled:hover { transform: none; }
 
   :global(.cover) { aspect-ratio: 4 / 3; width: 100%; }
   .cover.empty { display: block; background: var(--blush); }

@@ -17,7 +17,7 @@ const path = Astro.url.pathname.replace(/\/?$/, '/');
         {
           nav.map((item) => (
             <li>
-              <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>
+              <a href={item.href} aria-current={path === item.href ? 'page' : item.href !== '/' && path.startsWith(item.href) ? 'true' : undefined}>
                 {item.label}
               </a>
             </li>
@@ -80,12 +80,17 @@ const path = Astro.url.pathname.replace(/\/?$/, '/');
     transition: background-color 0.2s;
   }
   nav a:hover { background: var(--blush); }
-  nav a[aria-current='page'] {
+  nav a[aria-current] {
     background: var(--ink);
     color: var(--cream);
   }
-  @media (max-width: 420px) {
+  @media (max-width: 520px) {
     .brand-name { display: none; }
     nav a { padding: 8px 12px; }
+  }
+  @media (max-width: 400px) {
+    .bar { gap: 6px; }
+    ul { gap: 0; }
+    nav a { padding: 8px; font-size: 0.95rem; }
   }
 </style>

@@ -23,6 +23,7 @@ const events = defineCollection({
     partnerShort: z.string().optional(), // e.g. "CLA" → shown as "BB × CLA"
     bake: z.string().optional(), // what we made
     blurb: z.string().optional(),
+    album: z.url().optional(), // link to the full photo album, if it's public
     // Phase 2 (signup drops). Not used by the site yet.
     signup: z
       .object({
@@ -33,4 +34,28 @@ const events = defineCollection({
   }),
 });
 
-export const collections = { events };
+// One YAML file per night in src/content/recipes/, named exactly like the
+// event's file. A night can have several recipes. See README, "Add a recipe".
+const lists = z.array(z.object({ group: z.string().optional(), items: z.array(z.string()).min(1) })).min(1);
+const recipes = defineCollection({
+  loader: glob({ pattern: '**/*.yaml', base: './src/content/recipes' }),
+  schema: z.object({
+    recipes: z
+      .array(
+        z.object({
+          title: z.string(),
+          intro: z.string().optional(),
+          makes: z.string().optional(),
+          prep: z.string().optional(),
+          bake: z.string().optional(), // time + temperature
+          source: z.string().optional(), // shown as "Adapted from …"
+          note: z.string().optional(),
+          ingredients: lists,
+          steps: lists,
+        }),
+      )
+      .min(1),
+  }),
+});
+
+export const collections = { events, recipes };

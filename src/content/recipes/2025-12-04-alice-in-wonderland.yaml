@@ -1,0 +1,58 @@
+recipes:
+  - title: Queen of Hearts cookies
+    intro: Pink strawberry chocolate chip cookies that start from a box of cake mix.
+    prep: 30 min
+    bake: 10 min at 350°F
+    source: Sally's Baking
+    ingredients:
+      - items:
+          - ½ box (18.25 oz box) strawberry cake mix
+          - ½ tsp baking powder
+          - 1 large egg
+          - ⅙ cup vegetable or canola oil
+          - ½ tsp vanilla extract
+          - ⅝ cup semi-sweet or dark chocolate chips
+    steps:
+      - items:
+          - Heat the oven to 350°F and line a baking sheet with parchment.
+          - Stir the cake mix and baking powder together. Whisk the egg, oil and vanilla in a second bowl.
+          - Add wet to dry and stir hard until no dry pockets remain. Fold in the chips.
+          - Scoop 2-tablespoon mounds, a little taller than they are wide. Press extra chips on top if you like.
+          - Bake 10 minutes without letting them brown. Cool 3 minutes on the sheet, and press the tops down gently if they haven't sunk.
+  - title: '"Eat Me" frosted sugar cookies'
+    intro: Soft cut-out cookies with vanilla icing, like the ones Alice finds.
+    makes: About 30 cookies
+    prep: 30 min, plus 15 min to frost
+    bake: 8–10 min at 350°F
+    source: Sam Merritt
+    ingredients:
+      - group: Dough
+        items:
+          - 1 cup (226 g) unsalted butter, softened
+          - 1 cup (200 g) granulated sugar
+          - 1 tsp vanilla extract
+          - 1 large egg
+          - 2¾ cups (345 g) all-purpose flour
+          - 2 tbsp cornstarch
+          - ¼ tsp baking powder
+          - ½ tsp salt
+      - group: Icing
+        items:
+          - 3 cups (375 g) powdered sugar, sifted
+          - 2 tbsp light corn syrup
+          - 3–4 tbsp milk
+          - ½ tsp vanilla extract
+          - Gel food coloring
+    steps:
+      - group: Cookies
+        items:
+          - Heat the oven to 350°F and line a baking sheet.
+          - Cream the butter and sugar, then mix in the egg and vanilla.
+          - Whisk the dry ingredients together and add them slowly, in 4 or 5 parts. The dough is fairly dry.
+          - Roll out to ¼ inch on a floured surface, cut shapes, and space them 1 inch apart.
+          - Bake 8–10 minutes, until the edges just turn golden. Cool completely.
+      - group: Icing
+        items:
+          - Mix the powdered sugar, corn syrup, vanilla and 2 tbsp milk.
+          - Add more milk 1 tsp at a time until a drizzled ribbon holds its shape for a few seconds.
+          - Divide, color, spoon into bags with a corner snipped off, and decorate.

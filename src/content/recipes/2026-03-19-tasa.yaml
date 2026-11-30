@@ -1,0 +1,37 @@
+recipes:
+  - title: Pineapple cakes
+    intro: A hand-molded take on Taiwan's classic. Refreshing, buttery and not too sweet.
+    makes: 18 pieces
+    prep: 50 min
+    bake: 15 min at 340°F
+    source: Kavey Eats and Erica Yeah
+    ingredients:
+      - group: Pineapple jam
+        items:
+          - 660 g fresh pineapple, peeled and cored (or canned crushed)
+          - 1 cup (220 g) caster sugar
+          - 6 tbsp (80 g) unsalted butter
+      - group: Pastry
+        items:
+          - 4 tbsp (60 g) cold unsalted butter
+          - 3 tbsp + 1 tsp (40 g) shortening
+          - ⅓ cup powdered sugar
+          - 3½ tbsp (25 g) full-fat powdered milk
+          - 1¾ cups (230 g) pastry flour
+          - 1 tsp baking powder
+          - 70 g beaten egg (about 1½ eggs)
+    steps:
+      - group: Jam
+        items:
+          - Dice the pineapple into 5 mm pieces and strain for 10 minutes.
+          - Cook with the sugar in a wide pan over low to medium heat for about 30 minutes, stirring often, until most of the liquid is gone.
+          - Stir in the butter and cook no more than 5 minutes. Spread on a plate to cool.
+      - group: Dough
+        items:
+          - Sift the flour, powdered sugar, powdered milk and baking powder.
+          - Rub in the diced cold butter and shortening until crumbly. Mix in the egg until smooth. Chill 15 minutes.
+      - group: Fill and bake
+        items:
+          - Roll the jam into 20 g balls and the dough into 25 g balls.
+          - Flatten each dough ball into a nest, add a jam ball, and rotate it closed.
+          - Bake about 15 minutes at 340°F, checking for even color.

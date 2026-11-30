@@ -1,0 +1,120 @@
+---
+// Every past night in one compact photo grid. Each tile opens that night's
+// page (/gallery/<event id>/), which is also where the home page cards lead.
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Mascot from '../../components/Mascot.astro';
+import Photo from '../../components/Photo.astro';
+import paws from '../../assets/brand/tiger-paws.png';
+import { getEvents, monthYear } from '../../lib/events';
+import { photosFor } from '../../lib/photos';
+
+const { past } = await getEvents();
+---
+
+<Base title="Gallery" description="Photos and recipes from every Baking Bad bake night and collab.">
+  <section class="wrap head">
+    <div>
+      <h1>Gallery</h1>
+      <p class="muted">Every night we've baked. Pick one for its photos and recipe.</p>
+    </div>
+    <Mascot class="gallery-mascot" width={160} />
+  </section>
+
+  <ul class="wrap grid">
+    {
+      past.map((e, i) => {
+        const cover = photosFor(e.id)[0];
+        return (
+          <li>
+            <a href={`/gallery/${e.id}/`}>
+              {cover ? (
+                <Photo photo={cover} alt="" class="shot" eager={i < 10} sizes="(min-width: 1000px) 212px, (min-width: 800px) 25vw, (min-width: 560px) 33vw, 50vw" />
+              ) : (
+                <span class="shot empty">
+                  <Image src={paws} alt="" width={120} />
+                </span>
+              )}
+              {e.kind === 'collab' && <span class="tag">Collab</span>}
+              <span class="cap">
+                <span class="name">{e.displayTitle}</span>
+                {e.bake && <span class="bake">{e.bake}</span>}
+                <time datetime={e.date}>{monthYear(e)}</time>
+              </span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+</Base>
+
+<style>
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 20px 14px;
+  }
+  .head h1 { margin-bottom: 0.1em; }
+  .head p { margin: 0; }
+  :global(.gallery-mascot) { flex: none; width: 76px; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    margin-block: 0;
+    padding: 0;
+    list-style: none;
+  }
+  a {
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    color: var(--cream);
+    text-decoration: none;
+    isolation: isolate;
+  }
+  a :global(.shot) { position: absolute; inset: 0; }
+  a :global(.shot img) { transition: transform 0.6s var(--ease-out); }
+  a:hover :global(.shot img) { transform: scale(1.06); }
+  .empty { display: grid; place-items: end center; background: var(--apricot); }
+
+  .tag {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 0.2em 0.8em;
+    border-radius: 999px;
+    background: var(--apricot);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.74rem;
+  }
+  /* dark enough behind the text for AA contrast on any photo */
+  .cap {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 12px 10px;
+    background: linear-gradient(to top, rgb(40 24 12 / 0.86) 25%, rgb(40 24 12 / 0.64) 74%, transparent);
+    font-size: 0.8rem;
+    line-height: 1.3;
+  }
+  .name { font-family: var(--font-display); font-weight: 700; font-size: 1rem; line-height: 1.2; text-wrap: balance; }
+  .bake { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  time { font-weight: 700; color: var(--blush); }
+
+  @media (max-width: 999px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 799px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (max-width: 559px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    :global(.gallery-mascot) { width: 64px; }
+  }
+</style>

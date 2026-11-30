@@ -1,0 +1,42 @@
+recipes:
+  - title: Tartelettes aux fruits
+    intro: Crisp shells baked over an upside-down muffin pan, with custard, fruit and apricot glaze.
+    makes: 8 mini tarts
+    prep: 30 min, plus 40 min to chill the custard
+    bake: 15–20 min at 350°F
+    source: the French & Francophone Society, House of Nash Eats and The Spruce Eats
+    ingredients:
+      - group: Crust
+        items:
+          - 1¼ cups all-purpose flour
+          - ½ cup cold unsalted butter, in small pieces
+          - ⅔ cup powdered sugar
+          - 3 tbsp ice water
+      - group: Custard
+        items:
+          - ¾ cup granulated sugar
+          - ½ cup all-purpose flour
+          - ⅛ tsp fine salt
+          - 2 cups whole milk
+          - 2 large egg yolks
+          - 2 tbsp unsalted butter, in small pieces
+          - 1½ tsp vanilla extract
+      - group: Toppings
+        items:
+          - Apricot preserves
+          - Strawberries, kiwi and blueberries
+    steps:
+      - group: Custard
+        items:
+          - Whisk the sugar, flour, salt and milk in a saucepan until smooth. Boil gently 4–5 minutes, whisking, until thick. Take off the heat.
+          - Whisk about 1 cup of it into the yolks, return everything to the pan, and simmer 2–3 minutes.
+          - Off the heat, stir in the butter and vanilla. Press plastic wrap on the surface and chill about 40 minutes.
+      - group: Shells
+        items:
+          - Heat the oven to 350°F. Rub the flour, powdered sugar and butter together, then mix in the water.
+          - Roll 1–1½-inch balls and chill 10 minutes. Flatten to ⅛ inch.
+          - Grease the back of a muffin pan, press the disks over the cups, and poke holes in the tops.
+          - Bake 15–20 minutes, until no longer wet. Cool before removing.
+      - group: Assemble
+        items:
+          - Pipe in custard, arrange the fruit, and brush with warmed preserves.

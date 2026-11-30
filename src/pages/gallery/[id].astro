@@ -1,0 +1,162 @@
+---
+// One night: all its photos (and video), its recipe(s), and the nights
+// before and after it.
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ExternalLink from '../../components/ExternalLink.astro';
+import Photo from '../../components/Photo.astro';
+import PhotoViewer from '../../components/PhotoViewer.astro';
+import Recipe from '../../components/Recipe.astro';
+import { getEvents, type EventView } from '../../lib/events';
+import { photosFor, videos } from '../../lib/photos';
+
+export async function getStaticPaths() {
+  const { past } = await getEvents(); // newest first
+  return past.map((event, i) => ({
+    params: { id: event.id },
+    props: { event, newer: past[i - 1], older: past[i + 1] },
+  }));
+}
+
+interface Props {
+  event: EventView;
+  newer?: EventView;
+  older?: EventView;
+}
+const { event: e, newer, older } = Astro.props;
+const photos = photosFor(e.id);
+const clips = videos.filter((v) => v.event === e.id);
+const recipes = (await getEntry('recipes', e.id))?.data.recipes ?? [];
+// Square tiles that fill exactly two rows on wide screens: `cols` columns,
+// with the first `big` photos taking 2×2. Other counts use a plain grid.
+const total = photos.length + clips.length;
+const [cols, big] = { 5: [4, 1], 6: [6, 2], 7: [5, 1], 8: [4, 0], 9: [6, 1] }[total] ?? [5, 0];
+const org = e.kind === 'collab' ? e.partner : undefined;
+---
+
+<Base title={e.displayTitle} description={`Photos and recipe from ${e.displayTitle}${e.bake ? `: ${e.bake}` : ''}.`}>
+  <article class="wrap">
+    <a class="back" href="/gallery/"><span aria-hidden="true">←</span> All nights</a>
+    <header>
+      <span class:list={['pill', { soft: e.kind !== 'collab' }]}>{e.kindLabel}</span>
+      <h1>{e.displayTitle}</h1>
+      <p class="lede">
+        {e.bake && <strong>{e.bake}</strong>}
+        <span class="muted"><time datetime={e.date}>{e.longDate}</time>{org && <> · with {org}</>}</span>
+      </p>
+      {e.blurb && <p>{e.blurb}</p>}
+      <div class="btn-row">
+        {recipes.length > 0 && <a class="btn btn-primary" href="#recipe">{recipes.length > 1 ? `See the ${recipes.length} recipes` : 'See the recipe'}</a>}
+        {e.album && <ExternalLink class="btn btn-ghost" href={e.album}>More photos</ExternalLink>}
+      </div>
+    </header>
+
+    {
+      photos.length + clips.length > 0 ? (
+        <section class="photos" aria-label="Photos" style={`--cols:${cols}`}>
+          {photos.map((p, i) => (
+            <button type="button" class:list={{ big: i < big }} data-gallery={e.id} data-index={i} aria-label={`Enlarge photo ${i + 1} of ${photos.length}`}>
+              <Photo photo={p} alt="" eager={i < 8} sizes={i < big ? '(min-width: 760px) 440px, 67vw' : '(min-width: 760px) 270px, 33vw'} />
+            </button>
+          ))}
+          {clips.map((v) => (
+            <video controls muted loop playsinline preload="none" poster={v.poster} src={v.src} width={v.w} height={v.h} aria-label={`Video: ${v.label}`} />
+          ))}
+        </section>
+      ) : (
+        <p class="muted">Photos from this night are coming soon.</p>
+      )
+    }
+
+    {
+      recipes.length > 0 && (
+        <section id="recipe" class="recipes" aria-label={recipes.length > 1 ? 'Recipes' : 'Recipe'}>
+          {recipes.map((r, i) => <Recipe recipe={r} open={i === 0} />)}
+        </section>
+      )
+    }
+
+    <nav class="more" aria-label="More nights">
+      {newer && (
+        <a class="step" href={`/gallery/${newer.id}/`}>
+          {photosFor(newer.id)[0] && <Photo photo={photosFor(newer.id)[0]} alt="" class="thumb" sizes="72px" />}
+          <span><small>← Newer</small>{newer.displayTitle}</span>
+        </a>
+      )}
+      {older && (
+        <a class="step older" href={`/gallery/${older.id}/`}>
+          <span><small>Older →</small>{older.displayTitle}</span>
+          {photosFor(older.id)[0] && <Photo photo={photosFor(older.id)[0]} alt="" class="thumb" sizes="72px" />}
+        </a>
+      )}
+    </nav>
+  </article>
+
+  <PhotoViewer events={[e]} />
+</Base>
+
+<style>
+  article { padding-top: 14px; }
+  .back { display: inline-block; padding: 6px 0; font-family: var(--font-display); font-weight: 700; text-decoration: none; }
+  .back:hover { text-decoration: underline; }
+  header { margin: 6px 0 20px; }
+  h1 { margin: 8px 0 0.1em; }
+  .lede { margin-bottom: 14px; }
+  .lede > * { display: block; }
+
+  .photos {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    gap: 10px;
+  }
+  .photos > * {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: none;
+    overflow: hidden;
+  }
+  .big { grid-column: span 2; grid-row: span 2; }
+  .photos button { cursor: zoom-in; }
+  .photos button :global(.photo) { position: absolute; inset: 0; }
+  .photos button :global(img) { transition: transform 0.5s var(--ease-out); }
+  .photos button:hover :global(img) { transform: scale(1.04); }
+  .photos video { object-fit: cover; background: var(--blush); }
+
+  .recipes { display: grid; gap: 16px; margin-top: 40px; }
+
+  .more { display: flex; justify-content: space-between; gap: 12px; margin-top: 40px; }
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.25;
+    text-decoration: none;
+  }
+  .step:hover { color: var(--coral-text); }
+  .older { margin-left: auto; text-align: right; }
+  .step small { display: block; color: var(--ink-soft); font-size: 0.82rem; }
+  .step :global(.thumb) {
+    flex: none;
+    width: 72px;
+    height: 72px;
+    -webkit-mask: url('/scallop.svg') center / 100% 100% no-repeat;
+    mask: url('/scallop.svg') center / 100% 100% no-repeat;
+  }
+
+  @media (max-width: 760px) {
+    .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .big ~ .big { grid-column: auto; grid-row: auto; }
+    .step { gap: 10px; font-size: 0.92rem; }
+    .step :global(.thumb) { width: 52px; height: 52px; }
+  }
+</style>
