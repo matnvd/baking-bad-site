@@ -62,5 +62,28 @@ const ogImage = new URL('/og.png', Astro.site);
       <slot />
     </main>
     <Footer />
+    <script>
+      // ← / → switch between nights (links with data-key on a night's page),
+      // or between the header tabs everywhere else.
+      const BUSY = 'input, textarea, select, video, audio, dialog, [contenteditable], .track, .clips, .pager';
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        if (e.defaultPrevented || e.repeat || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        if ((e.target as Element).closest?.(BUSY)) return; // these use the arrows themselves
+        if (document.querySelector('dialog[open]') || document.documentElement.classList.contains('intro-on')) return;
+
+        const tabs = [...document.querySelectorAll<HTMLAnchorElement>('.site-header nav a')];
+        const here = tabs.findIndex((a) => a.getAttribute('aria-current') === 'page');
+        const onNight = document.querySelector('a[data-key]');
+        const link = onNight
+          ? document.querySelector<HTMLAnchorElement>(`a[data-key="${e.key}"]`)
+          : here >= 0
+            ? tabs[here + (e.key === 'ArrowRight' ? 1 : -1)]
+            : undefined;
+        if (!link) return;
+        e.preventDefault();
+        location.href = link.href;
+      });
+    </script>
   </body>
 </html>

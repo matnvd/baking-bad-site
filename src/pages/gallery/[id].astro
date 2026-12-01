@@ -70,13 +70,13 @@ const org = e.kind === 'collab' ? e.partner : undefined;
 
     <nav class="more" aria-label="More nights">
       {newer && (
-        <a class="step" href={`/gallery/${newer.id}/`}>
+        <a class="step" data-key="ArrowLeft" href={`/gallery/${newer.id}/`}>
           {photosFor(newer.id)[0] && <Photo photo={photosFor(newer.id)[0]} alt="" class="thumb" sizes="72px" />}
           <span><small>← Newer</small>{newer.displayTitle}</span>
         </a>
       )}
       {older && (
-        <a class="step older" href={`/gallery/${older.id}/`}>
+        <a class="step older" data-key="ArrowRight" href={`/gallery/${older.id}/`}>
           <span><small>Older →</small>{older.displayTitle}</span>
           {photosFor(older.id)[0] && <Photo photo={photosFor(older.id)[0]} alt="" class="thumb" sizes="72px" />}
         </a>
