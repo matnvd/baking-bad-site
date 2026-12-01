@@ -37,11 +37,11 @@ const org = e.kind === 'collab' ? e.partner : undefined;
     <header>
       <span class:list={['pill', { soft: e.kind !== 'collab' }]}>{e.kindLabel}</span>
       <h1>{e.displayTitle}</h1>
+      {e.blurb && <p class="blurb">{e.blurb}</p>}
       <p class="lede">
         {e.bake && <strong>{e.bake}</strong>}
         <span class="muted"><time datetime={e.date}>{e.longDate}</time>{org && <> · with {org}</>}</span>
       </p>
-      {e.blurb && <p>{e.blurb}</p>}
       <div class="btn-row">
         {recipes.length > 0 && <a class="btn btn-primary" href="#recipe">{recipes.length > 1 ? `See the ${recipes.length} recipes` : 'See the recipe'}</a>}
         {e.album && <ExternalLink class="btn btn-ghost" href={e.album}>More photos</ExternalLink>}
@@ -87,9 +87,20 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   article { padding-top: 14px; }
   .back { display: inline-block; padding: 6px 0; font-family: var(--font-display); font-weight: 700; text-decoration: none; }
   .back:hover { text-decoration: underline; }
-  header { margin: 6px 0 20px; }
+  /* recipe button on the right, level with the date just above the photos */
+  header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+    margin: 6px 0 14px;
+  }
+  header > * { grid-column: 1; }
+  header .pill { justify-self: start; }
+  header .btn-row { grid-column: 2; grid-row: 1 / span 5; align-self: end; justify-content: flex-end; }
+  header .btn { padding: 0.5em 1.1em; font-size: 0.88rem; }
   h1 { margin: 8px 0 0.1em; }
-  .lede { margin-bottom: 14px; }
+  .blurb { margin: 0 0 6px; }
+  .lede { margin: 0; }
   .lede > * { display: block; }
 
   .recipes { display: grid; gap: 16px; margin-top: 40px; }
@@ -118,6 +129,11 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   }
 
   @media (max-width: 760px) {
+    /* phones: the button sits beside the label, so the date keeps the full width */
+    header > * { grid-column: 1 / -1; }
+    header .pill { grid-column: 1; grid-row: 1; align-self: center; }
+    header .btn-row { grid-column: 2; grid-row: 1; align-self: center; gap: 8px; }
+    header .btn { font-size: 0.82rem; }
     .step { gap: 10px; font-size: 0.92rem; }
     .step :global(.thumb) { width: 52px; height: 52px; }
   }
