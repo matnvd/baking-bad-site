@@ -1,0 +1,106 @@
+---
+// A row of allergen icons. Tap (or press Enter) for the names.
+// Solid = in the recipe. Dashed = depends on the brand of a packaged ingredient.
+import { ICONS, type Allergen } from '../lib/allergens';
+
+interface Props {
+  contains: Allergen[];
+  mayContain?: Allergen[];
+  /** which edge the names line up with */
+  align?: 'left' | 'right';
+}
+const { contains, mayContain = [], align = 'left' } = Astro.props;
+const list = (a: string[]) => a.join(', ');
+const svg = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true' } as const;
+---
+
+{
+  contains.length + mayContain.length > 0 && (
+    <details class:list={['allergens', align]}>
+      <summary>
+        <span class="sr-only">
+          Allergens. {contains.length > 0 && `Contains ${list(contains)}.`} {mayContain.length > 0 && `May contain ${list(mayContain)}.`}
+        </span>
+        {contains.map((a) => (
+          <span class="badge" title={`Contains ${a}`}><svg {...svg} set:html={ICONS[a]} /></span>
+        ))}
+        {mayContain.map((a) => (
+          <span class="badge may" title={`May contain ${a}`}><svg {...svg} set:html={ICONS[a]} /></span>
+        ))}
+      </summary>
+      <div class="panel">
+        {contains.length > 0 && (
+          <>
+            <p class="k">Contains</p>
+            <ul>{contains.map((a) => <li><span class="badge"><svg {...svg} set:html={ICONS[a]} /></span>{a}</li>)}</ul>
+          </>
+        )}
+        {mayContain.length > 0 && (
+          <>
+            <p class="k">May contain <span>(depends on the brand)</span></p>
+            <ul>{mayContain.map((a) => <li><span class="badge may"><svg {...svg} set:html={ICONS[a]} /></span>{a}</li>)}</ul>
+          </>
+        )}
+        <p class="fine">From our recipe, and other foods share the kitchen. Always tell a bake leader about your allergies.</p>
+      </div>
+    </details>
+  )
+}
+
+<script>
+  // Close the names when clicking elsewhere or pressing Esc.
+  const openOnes = () => document.querySelectorAll<HTMLDetailsElement>('details.allergens[open]');
+  document.addEventListener('click', (e) => {
+    for (const d of openOnes()) if (!d.contains(e.target as Node)) d.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    for (const d of openOnes()) {
+      d.open = false;
+      d.querySelector('summary')?.focus();
+    }
+  });
+</script>
+
+<style>
+  .allergens { position: relative; text-align: left; }
+  summary { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px; border-radius: 999px; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .right summary { justify-content: flex-end; }
+  .badge {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: var(--ink);
+    background: var(--apricot);
+    -webkit-mask: url('/scallop.svg') center / 100% 100% no-repeat;
+    mask: url('/scallop.svg') center / 100% 100% no-repeat;
+    transition: background-color 0.2s;
+  }
+  .badge svg { width: 17px; height: 17px; }
+  summary:hover .badge:not(.may) { background: var(--coral); }
+  .may { background: none; border: 1.5px dashed var(--caramel-text); border-radius: 999px; -webkit-mask: none; mask: none; }
+  .may svg { width: 15px; height: 15px; }
+
+  .panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 20;
+    width: min(250px, 78vw);
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--card);
+    box-shadow: var(--shadow);
+    font-size: 0.92rem;
+  }
+  .right .panel { left: auto; right: 0; }
+  .k { margin: 0 0 6px; font-family: var(--font-display); font-weight: 700; }
+  .k span { font-family: var(--font-body); font-weight: 400; color: var(--ink-soft); }
+  ul { display: grid; gap: 4px; margin: 0 0 12px; padding: 0; list-style: none; }
+  li { display: flex; align-items: center; gap: 8px; text-transform: capitalize; }
+  .fine { margin: 0; font-size: 0.82rem; line-height: 1.45; color: var(--ink-soft); }
+</style>

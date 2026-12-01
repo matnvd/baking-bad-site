@@ -9,6 +9,7 @@
 // Date.now() with server time from the signup Worker.
 import type { EventView } from '../lib/events';
 import { site } from '../data/site';
+import Allergens from './Allergens.astro';
 import ExternalLink from './ExternalLink.astro';
 
 interface Props {
@@ -29,7 +30,14 @@ const payload = events.map((e) => ({
 
 <section class="countdown card" aria-labelledby="cd-heading" data-events={JSON.stringify(payload)}>
   <div class="cd-live" hidden={!next}>
-    <p class="pill next-pill">Next bake<svg class="next-ring" aria-hidden="true"><rect /></svg></p>
+    <div class="cd-top">
+      <p class="pill next-pill">Next bake<svg class="next-ring" aria-hidden="true"><rect /></svg></p>
+      <div class="cd-allergens">
+        {events.map((e, i) => (
+          <div hidden={i > 0}><Allergens contains={e.allergens} mayContain={e.mayContain} align="right" /></div>
+        ))}
+      </div>
+    </div>
     <h2 id="cd-heading" class="cd-title">{next?.displayTitle}</h2>
     <p class="cd-meta">
       {next && <time datetime={next.timeKnown ? next.startISO : next.date}>{next.dateLabel}</time>}
@@ -78,6 +86,7 @@ const payload = events.map((e) => ({
     const time = live.querySelector<HTMLTimeElement>('time');
     const rest = live.querySelector<HTMLElement>('.cd-rest')!;
     const then = live.querySelector<HTMLElement>('.cd-then')!;
+    const allergens = [...live.querySelectorAll<HTMLElement>('.cd-allergens > div')];
     const num = (unit: string) => clock.querySelector<HTMLElement>(`[data-unit="${unit}"] .num`)!;
     const unitLabel = clock.querySelector<HTMLElement>('[data-unit="days"] .unit')!;
     const signup = live.querySelector<HTMLButtonElement>('.signup-btn')!;
@@ -146,6 +155,7 @@ const payload = events.map((e) => ({
         time.dateTime = ev.timeKnown ? ev.start : ev.start.slice(0, 10);
       }
       rest.textContent = ' · ' + others.join(' · ');
+      allergens.forEach((el, i) => (el.hidden = i !== events.indexOf(ev)));
       clock.classList.toggle('tba', !ev.timeKnown);
       const after = events[events.indexOf(ev) + 1];
       then.hidden = !after;
@@ -199,6 +209,16 @@ const payload = events.map((e) => ({
       0 0 0 1px rgb(248 151 128 / 0.15),
       0 18px 48px -18px rgb(228 112 86 / 0.45),
       var(--shadow);
+  }
+  /* pill in the middle, allergens at the top right */
+  .cd-live { container-type: inline-size; }
+  .cd-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; gap: 18px; }
+  .cd-top .next-pill { grid-column: 2; margin: 0; }
+  .cd-allergens { grid-column: 3; }
+  @container (max-width: 470px) {
+    .cd-top { grid-template-columns: auto 1fr; padding-left: 7px; }
+    .cd-top .next-pill { grid-column: 1; }
+    .cd-allergens { grid-column: 2; }
   }
   /* "NEXT BAKE": deeper coral (cream text 5.1:1) with dashes slowly
      circling it (sized in the script above; still under reduced motion) */

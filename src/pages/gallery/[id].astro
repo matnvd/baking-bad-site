@@ -3,6 +3,7 @@
 // before and after it.
 import { getEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Allergens from '../../components/Allergens.astro';
 import ExternalLink from '../../components/ExternalLink.astro';
 import Photo from '../../components/Photo.astro';
 import PhotoPages from '../../components/PhotoPages.astro';
@@ -35,7 +36,10 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   <article class="wrap">
     <a class="back" href="/gallery/"><span aria-hidden="true">←</span> All nights</a>
     <header>
-      <span class:list={['pill', { soft: e.kind !== 'collab' }]}>{e.kindLabel}</span>
+      <div class="tags">
+        <span class:list={['pill', { soft: e.kind !== 'collab' }]}>{e.kindLabel}</span>
+        <Allergens contains={e.allergens} mayContain={e.mayContain} />
+      </div>
       <h1>{e.displayTitle}</h1>
       {e.blurb && <p class="blurb">{e.blurb}</p>}
       <p class="lede">
@@ -95,7 +99,7 @@ const org = e.kind === 'collab' ? e.partner : undefined;
     margin: 6px 0 14px;
   }
   header > * { grid-column: 1; }
-  header .pill { justify-self: start; }
+  .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
   header .btn-row { grid-column: 2; grid-row: 1 / span 5; align-self: end; justify-content: flex-end; }
   header .btn { padding: 0.5em 1.1em; font-size: 0.88rem; }
   h1 { margin: 8px 0 0.1em; }
@@ -131,7 +135,8 @@ const org = e.kind === 'collab' ? e.partner : undefined;
   @media (max-width: 760px) {
     /* phones: the button sits beside the label, so the date keeps the full width */
     header > * { grid-column: 1 / -1; }
-    header .pill { grid-column: 1; grid-row: 1; align-self: center; }
+    header .tags { grid-column: 1; grid-row: 1; align-self: center; }
+    header { column-gap: 12px; }
     header .btn-row { grid-column: 2; grid-row: 1; align-self: center; gap: 8px; }
     header .btn { font-size: 0.82rem; }
     .step { gap: 10px; font-size: 0.92rem; }

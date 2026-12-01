@@ -4,4 +4,5 @@ kind: bake-night
 time: "19:30"
 location: NCW Kitchen
 bake: Mint chocolate & cinnamon swirl
-
+allergens: [wheat, milk, eggs]
+mayContain: [soy]

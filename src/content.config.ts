@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { ALLERGENS } from './lib/allergens';
 
 // One YAML file per event in src/content/events/. The filename is the event's
 // id (e.g. 2026-11-18-mini-bundt-cakes) and also keys its photos in
@@ -23,6 +24,8 @@ const events = defineCollection({
     partnerShort: z.string().optional(), // e.g. "CLA" → shown as "BB × CLA"
     bake: z.string().optional(), // what we made
     blurb: z.string().optional(),
+    allergens: z.array(z.enum(ALLERGENS)).optional(), // in the recipe
+    mayContain: z.array(z.enum(ALLERGENS)).optional(), // depends on a packaged ingredient's brand
     album: z.url().optional(), // link to the full photo album, if it's public
     // Phase 2 (signup drops). Not used by the site yet.
     signup: z

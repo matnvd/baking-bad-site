@@ -62,7 +62,18 @@ partnerShort: VSA                          # collabs: shown as "BB × VSA"
 bake: Pandan honeycomb cake (bánh bò nướng)  # what we made (optional)
 ```
 
-Always quote `time` values. Commit and push; Cloudflare rebuilds in about a minute. The countdown always shows the next upcoming event (and the one after it), and moves on by itself once an event ends. Past events appear in the carousels and the Gallery after the next rebuild. To link a night's full photo album, add `album: https://…` (only if the album is public). (If `npm run dev` ever shows outdated event data after editing `content.config.ts`, run `npm run clean` and restart it.)
+Always quote `time` values. Commit and push; Cloudflare rebuilds in about a minute. The countdown always shows the next upcoming event (and the one after it), and moves on by itself once an event ends. Past events appear in the carousels and the Gallery after the next rebuild. 
+
+**Allergens:** list everything in the recipe under `allergens`, and anything that depends on a packaged ingredient's brand under `mayContain` (chocolate chips → soy). Choices: wheat, milk, eggs, peanuts, tree nuts, sesame, soy, coconut, fish, shellfish.
+
+```yaml
+allergens: [wheat, milk, eggs]
+mayContain: [soy]
+```
+
+If the night's recipe mentions an allergen the event doesn't list, the build stops and says which one. The check only knows common words, so still read the packages. Officers should review every list.
+
+To link a night's full photo album, add `album: https://…` (only if the album is public). (If `npm run dev` ever shows outdated event data after editing `content.config.ts`, run `npm run clean` and restart it.)
 
 ### Add photos for an event
 

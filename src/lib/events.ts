@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { found, type Allergen } from './allergens';
 
 export const TZ = 'America/New_York';
 const DEFAULT_LENGTH_MIN = 120;
@@ -15,6 +16,8 @@ export interface EventView {
   displayTitle: string;
   bake?: string;
   blurb?: string;
+  allergens: Allergen[];
+  mayContain: Allergen[];
   /** link to the full photo album */
   album?: string;
   /** "Collab" | "Bake night" | "Special" (shown on the night's page) */
@@ -76,6 +79,8 @@ export function toView(entry: EventEntry): EventView {
     displayTitle: d.kind === 'collab' && d.partner ? `BB × ${d.partnerShort ?? d.partner}` : d.title,
     bake: d.bake,
     blurb: d.blurb,
+    allergens: d.allergens ?? [],
+    mayContain: (d.mayContain ?? []).filter((a) => !d.allergens?.includes(a)),
     album: d.album,
     kindLabel: { 'bake-night': 'Bake night', collab: 'Collab', special: 'Special' }[d.kind],
     location: d.location,
@@ -94,8 +99,24 @@ export function toView(entry: EventEntry): EventView {
   };
 }
 
+/** Stops the build (warns in dev) if a recipe uses an allergen its event doesn't list. */
+async function checkAllergens(events: EventView[]) {
+  for (const { id, data } of await getCollection('recipes')) {
+    const e = events.find((x) => x.id === id);
+    if (!e) throw new Error(`src/content/recipes/${id}.yaml has no matching event file.`);
+    const items = data.recipes.flatMap((r) => r.ingredients.flatMap((g) => g.items));
+    const missing = found(items).filter((a) => !e.allergens.includes(a) && !e.mayContain.includes(a));
+    if (!missing.length) continue;
+    const msg = `Allergens: the recipe for ${id} uses ${missing.join(', ')}. Add it to "allergens" in src/content/events/${id}.yaml.`;
+    if (import.meta.env.PROD) throw new Error(msg);
+    // a dev server started before the schema changed can hold old event data
+    console.warn(`${msg} (Already there? Stop the dev server, run "npm run clean", and start it again.)`);
+  }
+}
+
 export async function getEvents() {
   const all = (await getCollection('events')).map(toView).sort((a, b) => a.startISO.localeCompare(b.startISO));
+  await checkAllergens(all);
   const now = Date.now();
   const upcoming = all.filter((e) => new Date(e.endISO).getTime() > now);
   const past = all.filter((e) => new Date(e.endISO).getTime() <= now).reverse(); // newest first

@@ -5,3 +5,5 @@ kind: bake-night
 time: "19:30"
 location: NCW Kitchen
 bake: Banana Pecan Cupcakes + caramel frosting + decor
+allergens: [wheat, milk, eggs, tree nuts]
+mayContain: [soy]

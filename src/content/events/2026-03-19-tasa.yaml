@@ -4,3 +4,5 @@ kind: collab
 partner: Taiwanese American Students Association
 partnerShort: TASA
 bake: Pineapple cakes
+allergens: [wheat, milk, eggs]
+mayContain: [soy]
