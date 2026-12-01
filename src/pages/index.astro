@@ -43,8 +43,6 @@ const titleLines = ["Princeton's", 'all-inclusive', 'student', 'baking club.'];
   </section>
 
   <div class="wrap stack">
-    <VideoReel />
-
     {
       nights.length > 0 && (
         <Carousel id="nights" title="Bake nights" subtitle="Movie themes, holidays, and whatever's in season." speed={26}>
@@ -52,6 +50,8 @@ const titleLines = ["Princeton's", 'all-inclusive', 'student', 'baking club.'];
         </Carousel>
       )
     }
+
+    <VideoReel />
 
     {
       collabs.length > 0 && (
