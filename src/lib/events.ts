@@ -30,6 +30,8 @@ export interface EventView {
   /** When the event counts as over. With no time set, the end of that day. */
   endISO: string;
   timeKnown: boolean;
+  /** When sign-ups open, if set. */
+  opensISO?: string;
   weekday: string; // "Wednesday"
   dateLabel: string; // "Wed, Nov 18"
   longDate: string; // "Wednesday, November 18, 2026"
@@ -89,6 +91,7 @@ export function toView(entry: EventEntry): EventView {
     startISO,
     endISO,
     timeKnown,
+    opensISO: d.signup && new Date(d.signup.opensAt).toISOString(),
     weekday: fmt({ weekday: 'long' }).format(noon),
     dateLabel: fmt({ weekday: 'short', month: 'short', day: 'numeric' }).format(noon),
     longDate: fmt({ weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }).format(noon),

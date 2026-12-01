@@ -7,7 +7,7 @@ interface Props {
   contains: Allergen[];
   mayContain?: Allergen[];
   /** which edge the names line up with */
-  align?: 'left' | 'right';
+  align?: 'left' | 'center';
 }
 const { contains, mayContain = [], align = 'left' } = Astro.props;
 const list = (a: string[]) => a.join(', ');
@@ -64,25 +64,25 @@ const svg = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'strok
 
 <style>
   .allergens { position: relative; text-align: left; }
-  summary { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px; border-radius: 999px; cursor: pointer; list-style: none; }
+  summary { display: flex; flex-wrap: wrap; gap: 3px; padding: 2px 0; border-radius: 999px; cursor: pointer; list-style: none; }
   summary::-webkit-details-marker { display: none; }
-  .right summary { justify-content: flex-end; }
+  .center summary { justify-content: center; }
   .badge {
     flex: none;
     display: grid;
     place-items: center;
-    width: 28px;
-    height: 28px;
+    width: 22px;
+    height: 22px;
     color: var(--ink);
     background: var(--apricot);
     -webkit-mask: url('/scallop.svg') center / 100% 100% no-repeat;
     mask: url('/scallop.svg') center / 100% 100% no-repeat;
     transition: background-color 0.2s;
   }
-  .badge svg { width: 17px; height: 17px; }
+  .badge svg { width: 14px; height: 14px; }
   summary:hover .badge:not(.may) { background: var(--coral); }
   .may { background: none; border: 1.5px dashed var(--caramel-text); border-radius: 999px; -webkit-mask: none; mask: none; }
-  .may svg { width: 15px; height: 15px; }
+  .may svg { width: 12.5px; height: 12.5px; }
 
   .panel {
     position: absolute;
@@ -97,7 +97,11 @@ const svg = { viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'strok
     box-shadow: var(--shadow);
     font-size: 0.92rem;
   }
-  .right .panel { left: auto; right: 0; }
+  .center .panel { left: 50%; transform: translateX(-50%); }
+  /* wide next-bake card: icons sit near its right edge, so open leftward */
+  @container next-bake (min-width: 360px) {
+    .center .panel { left: auto; right: 0; transform: none; }
+  }
   .k { margin: 0 0 6px; font-family: var(--font-display); font-weight: 700; }
   .k span { font-family: var(--font-body); font-weight: 400; color: var(--ink-soft); }
   ul { display: grid; gap: 4px; margin: 0 0 12px; padding: 0; list-style: none; }

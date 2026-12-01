@@ -27,11 +27,12 @@ const events = defineCollection({
     allergens: z.array(z.enum(ALLERGENS)).optional(), // in the recipe
     mayContain: z.array(z.enum(ALLERGENS)).optional(), // depends on a packaged ingredient's brand
     album: z.url().optional(), // link to the full photo album, if it's public
-    // Phase 2 (signup drops). Not used by the site yet.
+    // opensAt: when sign-ups drop; the home page counts down to it.
+    // capacity: for Phase 2, not used yet.
     signup: z
       .object({
         opensAt: z.iso.datetime({ offset: true }),
-        capacity: z.number().int().positive(),
+        capacity: z.number().int().positive().optional(),
       })
       .optional(),
   }),

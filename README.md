@@ -64,6 +64,15 @@ bake: Pandan honeycomb cake (bánh bò nướng)  # what we made (optional)
 
 Always quote `time` values. Commit and push; Cloudflare rebuilds in about a minute. The countdown always shows the next upcoming event (and the one after it), and moves on by itself once an event ends. Past events appear in the carousels and the Gallery after the next rebuild. 
 
+**Sign-up drop:** set when sign-ups open and the home page counts down to it. The Sign up button unlocks then, and the timer switches to the bake itself. (`-05:00` is Princeton's winter time; use `-04:00` mid-March to early November.)
+
+```yaml
+signup:
+  opensAt: "2026-11-30T20:00:00-05:00"
+```
+
+Without it, the timer counts to the bake's start time.
+
 **Allergens:** list everything in the recipe under `allergens`, and anything that depends on a packaged ingredient's brand under `mayContain` (chocolate chips → soy). Choices: wheat, milk, eggs, peanuts, tree nuts, sesame, soy, coconut, fish, shellfish.
 
 ```yaml
