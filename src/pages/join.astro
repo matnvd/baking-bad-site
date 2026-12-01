@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import ContactForms from '../components/ContactForms.astro';
 import ExternalLink from '../components/ExternalLink.astro';
 import paws from '../assets/brand/tiger-paws.png';
 import { site } from '../data/site';
@@ -93,6 +94,8 @@ const icons = {
       </dl>
     </div>
   </section>
+
+  <ContactForms />
 </Base>
 
 <style>

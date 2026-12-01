@@ -1,0 +1,162 @@
+---
+// Join page: feedback/requests, and collab requests from clubs. Both post to
+// functions/api/contact.ts, which emails the club inbox. If that fails, the
+// text stays put and a prefilled email is offered instead.
+import ExternalLink from './ExternalLink.astro';
+import { site } from '../data/site';
+---
+
+<section class="section" aria-labelledby="talk">
+  <div class="wrap">
+    <h2 id="talk">Talk to us</h2>
+    <p class="target ok" id="sent">Sent! Thanks for reaching out.</p>
+    <p class="target bad" id="not-sent">
+      That didn't send. Please email <ExternalLink href={`mailto:${site.email}`}>{site.email}</ExternalLink> instead.
+    </p>
+
+    <div class="forms">
+      <form class="card" method="post" action="/api/contact" data-to={site.email} data-done="Sent! Thanks for telling us." aria-labelledby="fb-title">
+        <input type="hidden" name="kind" value="feedback" />
+        <h3 id="fb-title">Feedback & requests</h3>
+        <p class="muted">Loved something? Want a certain dessert? Tell us.</p>
+        <label>
+          What's it about?
+          <select name="topic">
+            <option>Feedback on a bake night</option>
+            <option>Dessert request</option>
+            <option>Dietary request</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Name <span class="opt">(optional)</span><input name="name" maxlength="100" autocomplete="name" /></label>
+          <label>Email <span class="opt">(for a reply)</span><input type="email" name="email" maxlength="200" autocomplete="email" /></label>
+        </div>
+        <label class="grow">Message<textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+        <div class="send"><button class="btn btn-primary">Send</button></div>
+        <p class="status" role="status"></p>
+      </form>
+
+      <form class="card" method="post" action="/api/contact" data-to={site.email} data-done="Request sent! We'll reply by email." aria-labelledby="club-title">
+        <input type="hidden" name="kind" value="collab" />
+        <h3 id="club-title">Bake with your club</h3>
+        <p class="muted">Teach us a recipe from home. Request a BB × your club night.</p>
+        <label>Club name<input name="club" maxlength="120" autocomplete="organization" required /></label>
+        <div class="two">
+          <label>Your name<input name="name" maxlength="100" autocomplete="name" required /></label>
+          <label>Your email<input type="email" name="email" maxlength="200" autocomplete="email" required /></label>
+        </div>
+        <div class="two">
+          <label>Dessert idea <span class="opt">(optional)</span><input name="bake" maxlength="200" /></label>
+          <label>When? <span class="opt">(optional)</span><input name="when" maxlength="200" placeholder="e.g. a Thursday in March" /></label>
+        </div>
+        <label class="grow">Anything else? <span class="opt">(optional)</span><textarea name="message" rows="3" maxlength="4000"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+        <div class="send"><button class="btn btn-primary">Send request</button></div>
+        <p class="status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+  for (const form of document.querySelectorAll<HTMLFormElement>('.forms form')) {
+    const button = form.querySelector<HTMLButtonElement>('button')!;
+    const status = form.querySelector<HTMLElement>('.status')!;
+    let sending = false;
+
+    const show = (text: string, kind: 'ok' | 'bad' | '') => {
+      status.className = `status ${kind}`;
+      status.textContent = text;
+    };
+    // The same message as an email, with every answer filled in.
+    const mailto = (data: FormData) => {
+      const collab = data.get('kind') === 'collab';
+      const lines = [...data]
+        .filter(([k, v]) => k !== 'kind' && k !== 'website' && String(v).trim())
+        .map(([k, v]) => `${k[0].toUpperCase()}${k.slice(1)}: ${String(v).trim()}`);
+      const subject = collab ? `Collab request: ${data.get('club')}` : `Website feedback: ${data.get('topic')}`;
+      return `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (sending) return;
+      sending = true;
+      button.setAttribute('aria-disabled', 'true');
+      show('Sending…', '');
+      const data = new FormData(form);
+      let error = 'unavailable';
+      try {
+        const res = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+        const out = (await res.json()) as { ok?: boolean; error?: string };
+        error = out.ok ? '' : (out.error ?? 'unavailable');
+      } catch {
+        // offline, or no server (local dev): fall through to the email link
+      }
+      sending = false;
+      button.removeAttribute('aria-disabled');
+      if (!error) {
+        form.reset();
+        show(form.dataset.done!, 'ok');
+      } else if (error === 'invalid') {
+        show('Please check your answers and try again.', 'bad');
+      } else {
+        show(error === 'limit' ? "You've sent a few already. Try again in 10 minutes, or " : "That didn't send. Your message is still here; you can ", 'bad');
+        const link = document.createElement('a');
+        link.href = mailto(data);
+        link.textContent = 'email it to us';
+        status.append(link, '.');
+      }
+    });
+  }
+</script>
+
+<style>
+  .section { padding-top: 0; }
+  h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
+  .forms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+  form { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 22px; }
+  h3 { margin: 0; font-size: 1.25rem; }
+  .muted { margin: -6px 0 2px; font-size: 0.95rem; }
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; font-size: 0.92rem; }
+  .two label { display: block; }
+  .two label input { margin-top: 4px; }
+  .opt { font-weight: 400; color: var(--ink-soft); }
+  .grow { flex: 1; display: grid; grid-template-rows: auto 1fr; }
+  .grow:has(.opt) { display: block; }
+  .grow:has(.opt) textarea { margin-top: 4px; }
+  input, select, textarea {
+    width: 100%;
+    padding: 0.6em 0.8em;
+    border: 2px solid #b98d72; /* 3:1 on the card, so the field edges are visible */
+    border-radius: var(--radius-sm);
+    background: var(--cream);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 400;
+    font-size: 1rem; /* 16px+, so iPhones don't zoom in */
+  }
+  textarea { resize: vertical; min-height: 90px; }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline-offset: 1px; border-radius: var(--radius-sm); }
+  ::placeholder { color: var(--ink-soft); opacity: 1; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .send .btn { padding: 0.65em 1.5em; }
+  .btn[aria-disabled='true'] { opacity: 0.6; cursor: default; }
+  .status { margin: 0; font-weight: 700; font-size: 0.95rem; }
+  .status:empty { display: none; }
+  .ok { color: #2f6b3a; }
+  .bad { color: var(--coral-text); }
+  .target { display: none; scroll-margin-top: 110px; font-weight: 700; }
+  .target:target { display: block; }
+
+  @media (max-width: 820px) {
+    .forms { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 480px) {
+    form { padding: 18px; }
+    .two { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
