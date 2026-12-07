@@ -1,9 +1,9 @@
 # Baking Bad: club website
 
-The website for **Baking Bad**, Princeton's all-inclusive student baking club. It replaces the old WordPress site at `bakingbad.odus.princeton.edu`.
+The website for **Baking Bad**, Princeton's all-inclusive student baking club. Live at **https://bakingbad.pages.dev**. (The club's older WordPress site is at `bakingbad.odus.princeton.edu`.)
 
 - **Pages:** Home (intro animation, countdown to the next bake with a locked Sign up button, bake-night video loops, rotating Bake nights and Collabs carousels), Gallery (every night's photos and recipes; home page cards link into it), Team, Join (how to join + basic info).
-- **Stack:** [Astro](https://astro.build) + TypeScript, built to static HTML and hosted on **Cloudflare Pages** at `bakingbad.odus.princeton.edu` (a CNAME record managed by OIT). Event photos and video loops live in **Cloudflare R2** and are served at `/media/*` by a small Pages Function (`functions/media/[[path]].ts`).
+- **Stack:** [Astro](https://astro.build) + TypeScript, built to static HTML and hosted on **Cloudflare Pages** at `bakingbad.pages.dev`. Event photos and video loops live in **Cloudflare R2** and are served at `/media/*` by a small Pages Function (`functions/media/[[path]].ts`).
 - **Why static-first:** pages are pre-built and cached at Cloudflare's edge, so a traffic spike at signup time costs nothing. Anything live (countdown sync, signups, spots remaining) goes through small backend endpoints. See [Roadmap](#roadmap).
 
 ---
@@ -141,16 +141,12 @@ Cloudflare renames dashboard items now and then. If a label below doesn't match,
    - **Option 2, R2's own S3 keys:** **R2 Object Storage** → **Overview** → **Account Details** → **Manage** next to **API Tokens** → **Create Account API token**, permission **Object Read & Write** scoped to `bakingbad-media`. Copy the **Access Key ID** and **Secret Access Key** (shown only once) into `R2_ACCESS_KEY_ID` and `R2_SECRET_ACCESS_KEY`.
 4. **Upload the media:** `cp .env.example .env`, fill in `R2_ACCOUNT_ID` plus one option above, then `npm run photos:upload`. It should end with `Done. Uploaded … file(s).` (about 640 the first time). Never commit `.env`.
 5. **Create the Pages project (connected to GitHub):** **Workers & Pages** → **Create application** → **Pages** → **Connect to Git** → **GitHub** → pick this repo → **Begin setup**:
-   - **Project name:** `bakingbad` (the current project; its URL is https://bakingbad.pages.dev). It must match `name` in `wrangler.toml`; if you pick another name, change the file too. The project's URL is `<project-name>.pages.dev`, and the name can't be changed after the project is created.
+   - **Project name:** `bakingbad` (the current project; its URL is https://bakingbad.pages.dev). It must match `name` in `wrangler.toml`; if you pick another name, change the file too, and `site` in `astro.config.mjs`. The project's URL is `<project-name>.pages.dev`, and the name can't be changed after the project is created.
    - **Production branch:** `main` · **Framework preset:** None (or Astro) · **Build command:** `npm run build` · **Build output directory:** `dist` → **Save and Deploy**
    - **Node version:** the Pages build image defaults to Node 22.23.x, which this Astro version needs at minimum. If a build ever fails on the Node version, set the environment variable `NODE_VERSION` (e.g. `24`) in the project's settings, or add a `.node-version` file.
    - The R2 binding `MEDIA` → `bakingbad-media` comes from `wrangler.toml`, which is the source of truth: the dashboard shows the binding in the project's **Settings** but won't let you edit it there. The 404 page and `_headers` are picked up from `dist/` automatically.
 6. Open `https://<project-name>.pages.dev`. If photos show only colored placeholders, step 4 didn't finish (or the binding is missing).
-7. **Princeton address (`bakingbad.odus.princeton.edu`).** `princeton.edu`'s DNS is run by OIT, so this takes two steps, **in this order** (if the DNS record comes first, the address shows a Cloudflare 522 error):
-   1. In the Pages project: **Custom domains** → **Set up a domain** → enter `bakingbad.odus.princeton.edu` → **Continue**. Cloudflare then shows the CNAME record it needs.
-   2. Ask OIT to replace the current record for that name with: **Type** `CNAME` · **Name** `bakingbad.odus.princeton.edu` · **Target** `<project-name>.pages.dev`. Cloudflare checks the record and issues the HTTPS certificate on its own (via Let's Encrypt, Google Trust Services or SSL.com; `princeton.edu` has no CAA records restricting this). It shows **Active** once it's done.
-
-   Workers (instead of Pages) can't do this: Workers custom domains need the domain's DNS to be on your own Cloudflare account.
+7. **No Princeton address.** In Dec 2026 ODUS declined pointing `bakingbad.odus.princeton.edu` at this site, so it stays at `bakingbad.pages.dev`. If that changes: add the domain under the Pages project's **Custom domains** → **Set up a domain** → **My DNS provider** first, then have OIT point the name at `<project-name>.pages.dev` with a CNAME record (the other order shows a Cloudflare 522 error), and update `site` in `astro.config.mjs`.
 
 Every push to `main` builds and redeploys automatically. Other branches get their own preview URLs.
 
@@ -197,7 +193,8 @@ Better long term: verify a domain in Resend and set `CONTACT_FROM` the same way,
 - Turnstile bot protection, D1 for events and signups, and a k6 load test of the drop before using it for real.
 - Point the countdown's **Sign up** button at the real form (see the `TODO(phase 2)` in `Countdown.astro`); it currently unlocks when the timer hits zero and shows a "coming soon" note.
 - `/admin` behind Cloudflare Access (officer emails only) to create events, replacing the YAML files. The event schema already has a `signup` field (`opensAt`, `capacity`) shaped for this.
-- D1 and the sign-up API can live in Pages Functions (`functions/api/…`). Durable Objects can't be defined inside a Pages project, so they go in a small separate Worker that the Pages project binds to (a `durable_objects` binding with `script_name` in `wrangler.toml`). The site stays on Pages and keeps the Princeton address.
+- D1 and the sign-up API can live in Pages Functions (`functions/api/…`). Durable Objects can't be defined inside a Pages project, so they go in a small separate Worker that the Pages project binds to (a `durable_objects` binding with `script_name` in `wrangler.toml`). The site stays on Pages.
+- Alternative ODUS suggested (Dec 2026): run registration on **MyPrincetonU** (timed opening, capped spots, waitlist, dietary questions, first-timer ticket types; no weighted lottery). Then the countdown's **Sign up** button only needs to link to each event's MyPrincetonU page.
 
 **Phase 3**
 - Scheduled GitHub Action that syncs each event's "Website picks" Drive folder → `photos:build` → R2 + manifest, so officers just drag favorites into a folder.
