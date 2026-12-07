@@ -1,9 +1,10 @@
 {
-  "$comment": "Each event shows every photo in media/bake_nights/<source>/. The ones listed here come first (first = cover). To leave a photo out, add \"skip\": [\"IMG_1234.HEIC\"] to the event. Edit, then run `npm run photos:build`.",
+  "$comment": "Each event shows every photo in media/bake_nights/<source>/. The ones listed here come first (first = cover; it can be a video, which uses its first frame). \"homeCover\" (optional) swaps in a different photo on the home page's Collabs carousel only. To leave a photo out, add \"skip\": [\"IMG_1234.HEIC\"] to the event. Edit, then run `npm run photos:build`.",
   "events": {
     "2025-12-04-alice-in-wonderland": {
       "source": "1 __ Dec 4th - Alice in Wonderland",
       "photos": [
+        "IMG_1369.HEIC",
         "IMG_1338.HEIC",
         "IMG_1297.HEIC",
         "IMG_1318.HEIC",
@@ -16,6 +17,7 @@
     "2025-12-06-christmas": {
       "source": "2 __ Dec 6th - XMAS",
       "photos": [
+        "IMG_0151.HEIC",
         "IMG_0153.HEIC",
         "IMG_0141.HEIC",
         "IMG_1416.HEIC",
@@ -39,6 +41,7 @@
     "2026-02-26-when-harry-met-sally": {
       "source": "4 __ Feb 26th - When Harry Met Sally",
       "photos": [
+        "IMG_2533.HEIC",
         "IMG_2479.HEIC",
         "IMG_2452.HEIC",
         "IMG_2438.HEIC",
@@ -51,6 +54,7 @@
     "2026-03-19-tasa": {
       "source": "5 __ Mar 19th - TASA Collab",
       "photos": [
+        "IMG_0658.HEIC",
         "IMG_3043.HEIC",
         "IMG_0651.HEIC",
         "IMG_3039.HEIC",
@@ -58,11 +62,13 @@
         "IMG_0652.HEIC",
         "IMG_3030.HEIC",
         "IMG_3046.HEIC"
-      ]
+      ],
+      "homeCover": "IMG_4119.HEIC"
     },
     "2026-03-26-cla": {
       "source": "6 __ Mar 26th - CLA Collab",
       "photos": [
+        "IMG_4173.HEIC",
         "IMG_0704.HEIC",
         "IMG_0721.HEIC",
         "IMG_0737.HEIC",
@@ -70,14 +76,15 @@
         "IMG_0725.HEIC",
         "IMG_3116.HEIC",
         "IMG_3147.HEIC"
-      ]
+      ],
+      "homeCover": "IMG_3143.HEIC"
     },
     "2026-04-02-vsa": {
       "source": "7 __ Apr 2nd - VSA Collab",
       "photos": [
+        "IMG_3279.HEIC",
         "IMG_3278.HEIC",
         "IMG_3262.HEIC",
-        "IMG_3279.HEIC",
         "IMG_3280.HEIC",
         "IMG_3286.HEIC",
         "IMG_3290.HEIC",
@@ -87,11 +94,11 @@
     "2026-04-03-pfc": {
       "source": "8 __ Apr 3rd - PFC Collab",
       "photos": [
+        "IMG_3355.HEIC",
         "IMG_0859.HEIC",
         "IMG_3314.HEIC",
         "IMG_3318.HEIC",
         "IMG_3336.HEIC",
-        "IMG_3355.HEIC",
         "IMG_0865.HEIC",
         "IMG_3361.HEIC"
       ]
@@ -106,23 +113,26 @@
         "IMG_3478.HEIC",
         "IMG_3481.HEIC",
         "IMG_3473.HEIC"
-      ]
+      ],
+      "homeCover": "IMG_3449.HEIC"
     },
     "2026-04-30-french-francophone-society": {
       "source": "10 __ Apr 30th - French & Francophone Society Collab",
       "photos": [
+        "IMG_3922.HEIC",
         "IMG_1146.HEIC",
         "IMG_3852.HEIC",
         "IMG_1143.HEIC",
         "IMG_3883.HEIC",
         "IMG_3908.HEIC",
-        "IMG_1160.HEIC",
-        "IMG_3922.HEIC"
-      ]
+        "IMG_1160.HEIC"
+      ],
+      "homeCover": "IMG_3852.HEIC"
     },
     "2026-05-01-end-of-year-lava-cakes": {
       "source": "11 __ May 1st - EOY Lava Cake",
       "photos": [
+        "IMG_4021.HEIC",
         "IMG_4025.HEIC",
         "IMG_3980.HEIC",
         "IMG_3986.HEIC",
@@ -135,6 +145,7 @@
     "2026-09-16-pumpkin-muffins": {
       "source": "12 __ Sep 16th - Pumpkin Muffins",
       "photos": [
+        "IMG_0221.MOV",
         "IMG_8786.HEIC",
         "IMG_8772.HEIC",
         "IMG_8775.HEIC",
@@ -146,6 +157,7 @@
     "2026-10-03-snap": {
       "source": "13 __ Oct 3rd - SNAP Collab",
       "photos": [
+        "IMG_8986.HEIC",
         "IMG_8959.HEIC",
         "IMG_8935.HEIC",
         "IMG_8945.HEIC",
@@ -153,11 +165,13 @@
         "IMG_8939.HEIC",
         "IMG_8990.HEIC",
         "IMG_8988.HEIC"
-      ]
+      ],
+      "homeCover": "IMG_8935.HEIC"
     },
     "2026-10-29-sase": {
       "source": "14 __ Oct 29th - SASE Collab",
       "photos": [
+        "IMG_3777.jpeg",
         "IMG_9260.HEIC",
         "IMG_3776.jpeg",
         "IMG_3786.jpeg",
@@ -169,14 +183,15 @@
     "2026-11-05-cla": {
       "source": "15 __ Nov 5th - CLA 2nd Collab ",
       "photos": [
+        "IMG_3495.HEIC",
         "IMG_3491.HEIC",
         "IMG_3461.HEIC",
         "IMG_3466.HEIC",
         "IMG_3465.HEIC",
-        "IMG_3495.HEIC",
         "IMG_9377.HEIC",
         "IMG_3456.HEIC"
-      ]
+      ],
+      "homeCover": "IMG_3461.HEIC"
     },
     "2026-11-18-mini-bundt-cakes": {
       "source": "16 __ Nov 18th - Mini Bundt Cakes",
@@ -194,9 +209,9 @@
     "2026-12-03-senior-event": {
       "source": "17 __ Dec 3rd - Senior Event",
       "photos": [
+        "IMG_4891.HEIC",
         "IMG_1498.HEIC",
         "IMG_1211.JPG",
-        "IMG_4891.HEIC",
         "IMG_1495.HEIC",
         "IMG_1493.HEIC",
         "IMG_4888.HEIC",

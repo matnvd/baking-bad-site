@@ -35,6 +35,7 @@ mkdirSync(CACHE, { recursive: true });
 const before = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : { events: {} };
 const known = new Map(Object.values(before.events).flat().map((p) => [p.id, p]));
 const IMAGE = /\.(heic|jpe?g|png)$/i;
+const VIDEO = /\.(mov|mp4)$/i;
 const byName = new Intl.Collator('en', { numeric: true }).compare;
 
 const hashOf = (file) => createHash('sha1').update(readFileSync(file)).digest('hex').slice(0, 12);
@@ -42,6 +43,12 @@ const hashOf = (file) => createHash('sha1').update(readFileSync(file)).digest('h
 // HEIC → full-size JPEG (sharp can't decode iPhone HEVC images). Callers delete
 // the temporary JPEG when done; hundreds of them would fill the disk.
 async function decoded(src, hash) {
+  if (VIDEO.test(src)) {
+    // a video picked as a cover: use its first frame
+    const jpg = join(CACHE, `${hash}-${randomUUID()}.jpg`);
+    await run('ffmpeg', ['-v', 'error', '-y', '-i', src, '-frames:v', '1', '-q:v', '2', jpg]);
+    return jpg;
+  }
   if (!/\.heic$/i.test(src)) return src;
   // unique name: the same photo saved twice may be decoding at the same time
   const jpg = join(CACHE, `${hash}-${randomUUID()}.jpg`);
@@ -118,6 +125,15 @@ for (const p of done) {
   list.push({ id: p.id, w: p.w, h: p.h, color: p.color, widths: p.widths });
 }
 
+// Home page Collabs carousel: optional different photo per event ("homeCover").
+const homeCovers = {};
+for (const [event, { homeCover }] of Object.entries(picks.events)) {
+  if (!homeCover) continue;
+  const p = done.find((d) => d.event === event && d.file === homeCover);
+  if (!p) throw new Error(`homeCover ${homeCover} for ${event} isn't one of its photos`);
+  homeCovers[event] = p.id;
+}
+
 // Loader frames: small square crops of chosen covers.
 mkdirSync(join(OUT, 'loader'), { recursive: true });
 const loader = [];
@@ -175,7 +191,8 @@ if (videos.length) process.stdout.write('\n');
 // One photo per line, so the file stays readable in diffs.
 const lines = (list) => list.map((x) => `      ${JSON.stringify(x)}`).join(',\n');
 const eventsJson = Object.entries(events).map(([id, list]) => `    ${JSON.stringify(id)}: [\n${lines(list)}\n    ]`).join(',\n');
-writeFileSync(MANIFEST, `{\n  "events": {\n${eventsJson}\n  },\n  "loader": [\n${lines(loader)}\n  ],\n  "videos": [\n${lines(videos)}\n  ]\n}\n`);
+const homeJson = Object.entries(homeCovers).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
+writeFileSync(MANIFEST, `{\n  "events": {\n${eventsJson}\n  },\n  "homeCovers": {\n${homeJson}\n  },\n  "loader": [\n${lines(loader)}\n  ],\n  "videos": [\n${lines(videos)}\n  ]\n}\n`);
 console.log(
   `Wrote ${MANIFEST}: ${Object.values(events).flat().length} photos across ${Object.keys(events).length} events, ${loader.length} loader frames, ${videos.length} videos.`,
 );
