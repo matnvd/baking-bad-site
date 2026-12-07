@@ -970,6 +970,9 @@
       {"id":"2026-12-03-senior-event/fcf0db8c9845","w":4284,"h":5712,"color":"#c0b09c","widths":[480,960,1600]}
     ]
   },
+  "covers": {
+    "2026-02-26-when-harry-met-sally": {"id":"2026-02-26-when-harry-met-sally/746cf7171648","w":2117,"h":2097,"color":"#bab396","widths":[480,960,1600]}
+  },
   "homeCovers": {
     "2026-03-19-tasa": "2026-03-19-tasa/82e2ca8d95da",
     "2026-03-26-cla": "2026-03-26-cla/862c0cdd0d76",

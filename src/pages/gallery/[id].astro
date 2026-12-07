@@ -10,7 +10,7 @@ import PhotoPages from '../../components/PhotoPages.astro';
 import PhotoViewer from '../../components/PhotoViewer.astro';
 import Recipe from '../../components/Recipe.astro';
 import { getEvents, type EventView } from '../../lib/events';
-import { photosFor, videos } from '../../lib/photos';
+import { coverFor, photosFor, videos } from '../../lib/photos';
 
 export async function getStaticPaths() {
   const { past } = await getEvents(); // newest first
@@ -71,14 +71,14 @@ const org = e.kind === 'collab' ? e.partner : undefined;
     <nav class="more" aria-label="More nights">
       {newer && (
         <a class="step" data-key="ArrowLeft" href={`/gallery/${newer.id}/`}>
-          {photosFor(newer.id)[0] && <Photo photo={photosFor(newer.id)[0]} alt="" class="thumb" sizes="72px" />}
+          {coverFor(newer.id) && <Photo photo={coverFor(newer.id)!} alt="" class="thumb" sizes="72px" />}
           <span><small>← Newer</small>{newer.displayTitle}</span>
         </a>
       )}
       {older && (
         <a class="step older" data-key="ArrowRight" href={`/gallery/${older.id}/`}>
           <span><small>Older →</small>{older.displayTitle}</span>
-          {photosFor(older.id)[0] && <Photo photo={photosFor(older.id)[0]} alt="" class="thumb" sizes="72px" />}
+          {coverFor(older.id) && <Photo photo={coverFor(older.id)!} alt="" class="thumb" sizes="72px" />}
         </a>
       )}
     </nav>

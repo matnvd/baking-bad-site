@@ -2,7 +2,7 @@
 // A past event with its cover photo. Links to that night in the gallery.
 import Photo from './Photo.astro';
 import type { EventView } from '../lib/events';
-import { homeCoverFor, photosFor } from '../lib/photos';
+import { coverFor, homeCoverFor } from '../lib/photos';
 import { monthYear } from '../lib/events';
 
 interface Props {
@@ -11,7 +11,7 @@ interface Props {
   home?: boolean;
 }
 const { event: e, home = false } = Astro.props;
-const cover = home ? homeCoverFor(e.id) : photosFor(e.id)[0];
+const cover = home ? homeCoverFor(e.id) : coverFor(e.id);
 const fullName = e.kind === 'collab' && e.partnerShort ? e.partner : undefined;
 ---
 

@@ -1,5 +1,5 @@
 {
-  "$comment": "Each event shows every photo in media/bake_nights/<source>/. The ones listed here come first (first = cover; it can be a video, which uses its first frame). \"homeCover\" (optional) swaps in a different photo on the home page's Collabs carousel only. To leave a photo out, add \"skip\": [\"IMG_1234.HEIC\"] to the event. Edit, then run `npm run photos:build`.",
+  "$comment": "Each event shows every photo in media/bake_nights/<source>/. The ones listed here come first (first = cover; it can be a video, which uses its first frame). \"coverCrop\": [left, top, width, height] (optional, fractions of the photo) crops the cover wherever it is shown as the cover; the night's own photos keep the full one. \"homeCover\" (optional) swaps in a different photo on the home page's Collabs carousel only. To leave a photo out, add \"skip\": [\"IMG_1234.HEIC\"] to the event. Edit, then run `npm run photos:build`.",
   "events": {
     "2025-12-04-alice-in-wonderland": {
       "source": "1 __ Dec 4th - Alice in Wonderland",
@@ -49,6 +49,12 @@
         "IMG_2480.HEIC",
         "IMG_2492.HEIC",
         "IMG_2501.HEIC"
+      ],
+      "coverCrop": [
+        0.16,
+        0,
+        0.7,
+        0.52
       ]
     },
     "2026-03-19-tasa": {

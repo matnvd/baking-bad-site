@@ -33,7 +33,7 @@ mkdirSync(CACHE, { recursive: true });
 
 // Already-built photos are reused, so a rerun only processes new ones.
 const before = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : { events: {} };
-const known = new Map(Object.values(before.events).flat().map((p) => [p.id, p]));
+const known = new Map([...Object.values(before.events).flat(), ...Object.values(before.covers ?? {})].map((p) => [p.id, p]));
 const IMAGE = /\.(heic|jpe?g|png)$/i;
 const VIDEO = /\.(mov|mp4)$/i;
 const byName = new Intl.Collator('en', { numeric: true }).compare;
@@ -125,6 +125,35 @@ for (const p of done) {
   list.push({ id: p.id, w: p.w, h: p.h, color: p.color, widths: p.widths });
 }
 
+// Cropped covers ("coverCrop": [left, top, width, height] as fractions): a
+// separate image used wherever the night's cover is shown.
+const covers = {};
+for (const [event, { source, photos, coverCrop }] of Object.entries(picks.events)) {
+  if (!coverCrop) continue;
+  const [l, t, w, h] = coverCrop;
+  const src = join(MEDIA, source, photos[0]);
+  const hash = createHash('sha1').update(readFileSync(src)).update(coverCrop.join()).digest('hex').slice(0, 12);
+  const id = `${event}/${hash}`;
+  const old = known.get(id);
+  const built = old?.widths.every((x) => ['avif', 'webp'].every((ext) => existsSync(join(OUT, event, `${hash}-${x}.${ext}`))));
+  if (old && built) {
+    covers[event] = old;
+    continue;
+  }
+  const { data, info } = await upright(src, hash);
+  const box = { left: Math.round(l * info.width), top: Math.round(t * info.height), width: Math.round(w * info.width), height: Math.round(h * info.height) };
+  const cropped = await sharp(data).extract(box).toBuffer();
+  const widths = WIDTHS.filter((x) => x < box.width).concat(box.width < WIDTHS.at(-1) ? [box.width] : []).slice(0, WIDTHS.length);
+  for (const x of widths) {
+    const base = join(OUT, event, `${hash}-${x}`);
+    await sharp(cropped).resize({ width: x }).avif({ quality: 52, effort: 5 }).toFile(`${base}.avif`);
+    await sharp(cropped).resize({ width: x }).webp({ quality: 78 }).toFile(`${base}.webp`);
+  }
+  const { channels } = await sharp(cropped).resize(64).stats();
+  const color = '#' + channels.slice(0, 3).map((c) => Math.round(c.mean * 0.7 + 250 * 0.3).toString(16).padStart(2, '0')).join('');
+  covers[event] = { id, w: box.width, h: box.height, color, widths };
+}
+
 // Home page Collabs carousel: optional different photo per event ("homeCover").
 const homeCovers = {};
 for (const [event, { homeCover }] of Object.entries(picks.events)) {
@@ -191,8 +220,9 @@ if (videos.length) process.stdout.write('\n');
 // One photo per line, so the file stays readable in diffs.
 const lines = (list) => list.map((x) => `      ${JSON.stringify(x)}`).join(',\n');
 const eventsJson = Object.entries(events).map(([id, list]) => `    ${JSON.stringify(id)}: [\n${lines(list)}\n    ]`).join(',\n');
+const coversJson = Object.entries(covers).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
 const homeJson = Object.entries(homeCovers).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
-writeFileSync(MANIFEST, `{\n  "events": {\n${eventsJson}\n  },\n  "homeCovers": {\n${homeJson}\n  },\n  "loader": [\n${lines(loader)}\n  ],\n  "videos": [\n${lines(videos)}\n  ]\n}\n`);
+writeFileSync(MANIFEST, `{\n  "events": {\n${eventsJson}\n  },\n  "covers": {\n${coversJson}\n  },\n  "homeCovers": {\n${homeJson}\n  },\n  "loader": [\n${lines(loader)}\n  ],\n  "videos": [\n${lines(videos)}\n  ]\n}\n`);
 console.log(
   `Wrote ${MANIFEST}: ${Object.values(events).flat().length} photos across ${Object.keys(events).length} events, ${loader.length} loader frames, ${videos.length} videos.`,
 );

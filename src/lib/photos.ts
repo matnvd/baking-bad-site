@@ -31,12 +31,18 @@ export function photosFor(eventId: string): Photo[] {
   return events[eventId] ?? [];
 }
 
+const covers = (manifest.covers ?? {}) as Record<string, Photo>;
+/** A night's cover, as shown in the Gallery, carousels and links: its first
+ *  photo, or a cropped copy of it (coverCrop in photo-picks.json). */
+export function coverFor(eventId: string): Photo | undefined {
+  return covers[eventId] ?? photosFor(eventId)[0];
+}
+
 const homeCovers = (manifest.homeCovers ?? {}) as Record<string, string>;
 /** The photo for the home page's Collabs carousel: a "Baking Bad × …" sign if
  *  the event has one (homeCover in photo-picks.json), otherwise its cover. */
 export function homeCoverFor(eventId: string): Photo | undefined {
-  const list = photosFor(eventId);
-  return list.find((p) => p.id === homeCovers[eventId]) ?? list[0];
+  return photosFor(eventId).find((p) => p.id === homeCovers[eventId]) ?? coverFor(eventId);
 }
 
 export function srcset(p: Photo, ext: 'avif' | 'webp') {

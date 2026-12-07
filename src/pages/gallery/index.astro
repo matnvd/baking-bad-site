@@ -7,7 +7,7 @@ import Mascot from '../../components/Mascot.astro';
 import Photo from '../../components/Photo.astro';
 import paws from '../../assets/brand/tiger-paws.png';
 import { getEvents, monthYear } from '../../lib/events';
-import { photosFor } from '../../lib/photos';
+import { coverFor } from '../../lib/photos';
 
 const { past } = await getEvents();
 ---
@@ -24,7 +24,7 @@ const { past } = await getEvents();
   <ul class="wrap grid">
     {
       past.map((e, i) => {
-        const cover = photosFor(e.id)[0];
+        const cover = coverFor(e.id);
         return (
           <li class:list={{ lead: i === 0 }}>
             <a href={`/gallery/${e.id}/`}>
